@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T08:19:40.317021+00:00",
+  "generated_at": "2026-12-05T17:28:14.858145+00:00",
   "model": "claude-sonnet-4-6",
   "backend": "openrouter",
   "sources": [
@@ -17,7 +17,7 @@
    {
     "name": "The Next Platform",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Blocks and Files",
@@ -32,12 +32,12 @@
    {
     "name": "Tom's Hardware",
     "ok": true,
-    "count": 8
+    "count": 10
    },
    {
     "name": "IEEE Spectrum",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "name": "The Register Off-Prem",
@@ -57,32 +57,32 @@
    {
     "name": "Bloomberg Tech",
     "ok": true,
-    "count": 16
+    "count": 9
    },
    {
     "name": "Bloomberg (via Google News)",
     "ok": true,
-    "count": 41
+    "count": 21
    },
    {
     "name": "Reuters (via Google News)",
     "ok": true,
-    "count": 18
+    "count": 14
    },
    {
     "name": "The Elec",
     "ok": true,
-    "count": 18
+    "count": 15
    },
    {
     "name": "Korea (Herald / Times / Chosun)",
     "ok": true,
-    "count": 3
+    "count": 2
    },
    {
     "name": "SCMP Tech",
     "ok": true,
-    "count": 5
+    "count": 1
    },
    {
     "name": "EE News Europe",
@@ -451,8 +451,8 @@
    },
    {
     "name": "Vishay",
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 2
    },
    {
     "name": "Littelfuse",
@@ -581,13 +581,13 @@
    },
    {
     "name": "GlobeNewswire Semiconductors",
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 2
    },
    {
     "name": "GlobeNewswire Computer Hardware",
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 1
    },
    {
     "name": "PR Newswire Semiconductors",
@@ -612,7 +612,7 @@
    {
     "name": "Data Center Dynamics",
     "ok": true,
-    "count": 16
+    "count": 7
    },
    {
     "name": "Data Center Knowledge",
@@ -646,13 +646,13 @@
    },
    {
     "name": "Fierce Electronics",
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
     "name": "TechCrunch AI",
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "Chips and Cheese",
@@ -661,18 +661,18 @@
    },
    {
     "name": "More Than Moore",
-    "ok": false,
+    "ok": true,
     "count": 0
    },
    {
     "name": "Gazettabyte",
-    "ok": false,
+    "ok": true,
     "count": 0
    },
    {
     "name": "Topic: co-packaged optics / SiPh",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Topic: optical transceivers",
@@ -682,17 +682,17 @@
    {
     "name": "Topic: HBM",
     "ok": true,
-    "count": 10
+    "count": 2
    },
    {
     "name": "Topic: advanced packaging",
     "ok": true,
-    "count": 2
+    "count": 3
    },
    {
     "name": "Topic: AI silicon",
     "ok": true,
-    "count": 44
+    "count": 20
    },
    {
     "name": "Topic: foundry / process",
@@ -702,27 +702,27 @@
    {
     "name": "Topic: semicap",
     "ok": true,
-    "count": 11
+    "count": 2
    },
    {
     "name": "Topic: datacenter power",
     "ok": true,
-    "count": 14
+    "count": 6
    },
    {
     "name": "Topic: liquid cooling",
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "Topic: interconnect fabrics",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Topic: SiC / GaN power",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "name": "Topic: chip startup funding",
@@ -732,12 +732,12 @@
    {
     "name": "Topic: export controls",
     "ok": true,
-    "count": 10
+    "count": 4
    },
    {
     "name": "Topic: neocloud / AI compute",
     "ok": true,
-    "count": 21
+    "count": 10
    },
    {
     "name": "Topic: enterprise storage",
@@ -746,9 +746,75 @@
    }
   ],
   "candidates": 120,
-  "kept": 4
+  "kept": 6
  },
  "items": [
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+   "title": "Nvidia crisis deepens as \u2018material weaknesses\u2019 in financial controls emerge, delays filing",
+   "source": "SCMP Tech",
+   "published": "2026-12-05T10:19:00+00:00",
+   "why": "Nvidia delays 10-Q filing after identifying material weaknesses in financial controls while a board investigation examines potential export control violations\u2014major governance risk for the leading AI accelerator supplier.",
+   "topic": "ai-infra",
+   "tag": "deep-dive",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T17:28:14.858145+00:00"
+  },
+  {
+   "url": "https://www.thelec.net/news/articleView.html?idxno=16203",
+   "title": "Nvidia's Huang Acknowledges Nonpublic Agreement With China Over Mellanox Deal",
+   "source": "The Elec",
+   "published": "2026-12-05T22:17:15+00:00",
+   "why": "Huang acknowledged a secret CCP agreement during the Mellanox acquisition that allegedly restricted technology transfers, adding a new dimension to Nvidia's export control scrutiny.",
+   "topic": "ai-infra",
+   "tag": "deep-dive",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T17:28:14.858145+00:00"
+  },
+  {
+   "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+   "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+   "source": "Tom's Hardware",
+   "published": "2026-12-05T11:30:00+00:00",
+   "why": "Micron CEO confirms full exit from mobile 3D NAND, redirecting all capacity to data center SSDs\u2014a significant supply-mix shift with implications for datacenter storage pricing and HBM/LPDDR roadmap focus.",
+   "topic": "memory",
+   "tag": "deep-dive",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T17:28:14.858145+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+   "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+   "source": "Bloomberg Tech",
+   "published": "2026-12-05T08:06:08+00:00",
+   "why": "Hon Hai's 49% year-over-year revenue surge in November confirms AI server build-out demand remains robust despite OpenAI revenue miss concerns.",
+   "topic": "ai-infra",
+   "tag": "digest",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T17:28:14.858145+00:00"
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/",
+   "title": "Re:Invent 2026: How AWS plans to win the AI race",
+   "source": "Data Center Dynamics",
+   "published": "2026-12-04T17:00:40+00:00",
+   "why": "Re:Invent 2026 DCD analysis covers AWS's full AI infrastructure stack\u2014custom silicon, networking, capacity, and construction\u2014offering a consolidated competitive benchmark against other hyperscalers.",
+   "topic": "ai-infra",
+   "tag": "digest",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T17:28:14.858145+00:00"
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+   "title": "Pipeline feeding xAI\u2019s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+   "source": "Tom's Hardware",
+   "published": "2026-12-05T12:00:00+00:00",
+   "why": "xAI's Colossus 2 pipeline vented 219 tonnes of natural gas in 20 minutes due to a safety system pressure failure, highlighting infrastructure reliability risks at hyperscale AI clusters.",
+   "topic": "ai-infra",
+   "tag": "fyi",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T17:28:14.858145+00:00"
+  },
   {
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
    "title": "Intel Foundry customers mulling equity investments, CFO reveals",
@@ -3432,282 +3498,9 @@
    "tag": "digest",
    "date": "2026-11-21",
    "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://www.servethehome.com/jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-narrower-dimms/",
-   "title": "JEDEC Previews DDR6 Memory Standard: 2.35x More Bandwidth, 44% Narrower DIMMs",
-   "source": "ServeTheHome",
-   "published": "2026-11-20T23:40:12+00:00",
-   "why": "JEDEC has released first DDR6 specs showing 2.35x bandwidth over DDR5 and 44% narrower DIMMs, the most significant server memory standard change in years.",
-   "topic": "memory",
-   "tag": "deep-dive",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-3/",
-   "title": "\u201cBuilding the Future AI Ecosystem Around Memory\u201d: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "source": "SK Hynix",
-   "published": "2026-11-20T06:56:09+00:00",
-   "why": "SK Hynix used SC26 to present its memory-centric AI ecosystem vision, relevant for tracking HBM roadmap and AI infrastructure positioning.",
-   "topic": "memory",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0lVX2ZZa3c3NkJvd3dNbnNMN3Vzc1hNSVZaNEctQm1yV3l5Yi1qbnlqaGhuQl8tU0JScU9XSlV6dWVwNXBOYVhUejNZSjdGNmtuQ3Y5eXoxenUtZl9Xc3lNMC1aOWlEVHp3Vm9HUWJaSXRrOVU5T3VEV3dkNlBFYTdsWHdlZk80UzQycGxEdmJTazRqNUltVzVWdWUyMHhnVTAxWFBRa0MtcngzSlpiNWx3?oc=5",
-   "title": "Taiwan Bans Short Sales of Stocks in New Move to Calm Markets - Bloomberg.com",
-   "source": "Bloomberg (via Google News)",
-   "published": "2026-11-21T09:03:38+00:00",
-   "why": "HBM now consumes 23% of DRAM wafer capacity with forecasts of 30% by 2027, directly quantifying supply tightness that drives memory pricing and AI accelerator availability.",
-   "topic": "memory",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iZUlUZlRBQWJscEFCNlZoUTRoSExsY2ludC1DcmtDV19jMGdocGtZSU15dXhubWhYeTBMb2Q5Z0RaSWN1U0F5MFdmSU5ILW1BRGJn?oc=5",
-   "title": "The Prehistory of AI Power Supply: How Lighting, Automotive, and Industrial Electronics Integrate into Modern Computing Power Infrastructure - 36Kr",
-   "source": "Topic: SiC / GaN power",
-   "published": "2026-11-21T01:42:38+00:00",
-   "why": "Samsung taps a HBM4-focused executive to lead its memory division, signaling an organizational push to close the HBM gap with SK Hynix.",
-   "topic": "memory",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnVVa2ZPNWdjTlhFaEFXYmU3NUhuN3BOV2dsbVlnZ013TS1XSGRjcnF6bjJiLUViejhLY2l3NkxOYXlGLV9rUUpKY0tJbTZHb1hsR2xVMjZ2LVB4Z0l1eHJjSFlSRzEtaEVQS0VwZGtMUW5sa21pMm5adFZyeVpPTHk3TkZxM3JiWUw4SkJWQTJjOFpo?oc=5",
-   "title": "SK Hynix reportedly plans to buy HBM bonding tools from Besi - digitimes",
-   "source": "Topic: HBM",
-   "published": "2026-11-20T04:29:24+00:00",
-   "why": "SK Hynix is reportedly sourcing HBM hybrid bonding tools from Besi, confirming Besi's role in next-gen HBM4 advanced packaging supply chain.",
-   "topic": "packaging",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNYkp2U2hlWkhQZHJTVUVoM1Y5U2R6N3FXOEExWC1remRUc0dvcHZMTlBZSHVOM2poSmFnOHlsZ3UxSFlHTHItR3lzYk4tT1c5MmFzVzI5c1VtX3M?oc=5",
-   "title": "SemiAnalysis teardown: Apple's M5 Ultra connects two dies with TSMC hybrid bonding, lifting interconnect density more than 6x - BigGo Finance",
-   "source": "Topic: advanced packaging",
-   "published": "2026-11-20T12:08:00+00:00",
-   "why": "SemiAnalysis teardown finds Apple M5 Ultra uses TSMC hybrid bonding to connect two dies with 6x higher interconnect density than prior die-to-die approaches.",
-   "topic": "packaging",
-   "tag": "deep-dive",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSi1oZG9URHdnSVhJWWs1THZ6b1JBVWJHODR5ZE5fajVzaS1zZGhfdGlfajJkTUpmeUduODNlNTN0bTFSUEZCZHROd1IzSF9DeWxKUmYyT0IyVTh6Zy1ab1ZXd1BfSjFQcC1paFhiS3NTM1NSQUlMNmhDa1pUNl9WMW9xM3NTTzI5aF95NXNaVnI2WXV6TlhxZ3h3WHh2NldhZzhvekxPb1dQczVXcXZYT2tkWjAxNS1uYmhF?oc=5",
-   "title": "Instant view: Nasdaq plunges 5% a day after Anthropic debut, but investors still believe in AI - Reuters",
-   "source": "Reuters (via Google News)",
-   "published": "2026-11-20T21:30:13+00:00",
-   "why": "Nasdaq's 5% plunge following Anthropic's IPO debut reflects market concern about AI infrastructure spending sustainability, directly relevant to semiconductor demand outlook.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://www.datacenterdynamics.com/en/news/lambda-deploys-nvidia-photonics-switches-at-qscale-data-center/",
-   "title": "Lambda deploys Nvidia Photonics switches at QScale data center",
-   "source": "Data Center Dynamics",
-   "published": "2026-11-20T16:00:00+00:00",
-   "why": "Lambda has deployed Nvidia co-packaged optics switches at a live data center, marking one of the first real-world CPO switch deployments in an AI compute cluster.",
-   "topic": "optics",
-   "tag": "deep-dive",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZXcxTVI2WG04R0R6QngzRktsQUdlYjNrejVYengwZEtPUFl2dGZuM2VjejdIWmFLMkxpc3VEdVNuQ2JLdmNIQkF6T1JzZUJERVhQb1FMdUZBY3kxeEFKNDB3SGRSVHBjNHctdEpINm1mSkF3dzZvazBncmM4ME5TTVNTSWhPeWpSdlU0UXRoaXdtTUdNRzRvbmtUU3dCLXZLMkR30gGoAUFVX3lxTFAxNUtsMjI4WUNCYzY2MFhJbDhoLUFDWUZRY2hqRTNYQkoxSlctRFpKVE9RODlmRjJmQ3NvWXlyUzVkenFCaVladllxNXBpU29VMjhqd0VfVW5rb1V4TFB0UG5YSEZHUXktMjdtZWw3X0tudl9DS3AwNzRDNjFIRTNWY21BRnRveG54c0pjbWhaczJyVWg2cGlOQVFIbHoybE9Kbjl6SjBiNw?oc=5",
-   "title": "KRX activates sell-side sidecar for KOSPI on sharp fall - The Korea Times",
-   "source": "Korea (Herald / Times / Chosun)",
-   "published": "2026-11-20T03:17:03+00:00",
-   "why": "Samsung named new HBM4-focused memory chief, underscoring organizational urgency to regain competitiveness in high-bandwidth memory for AI accelerators.",
-   "topic": "memory",
-   "tag": "fyi",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblRYUlpIVHNBcE9MZkJUVlAtRG91S3lzTng0Y3JQdExvSGptTHBvbFEyZGN1eTNKMzU0a0pSWHp1a0VCQVlWbE5kR0xORDlVUlN0YmhMOW43bmJ1SUVDRk9UR2d0S2pPNmJGRnNyRHl2SWI2OTRaMmRvWThqb0kzWFA3ekVHTEk1Q3FGaExjUzh6Q0ppM3IzN3VBaGNyZGRtMnBZSml1Y3Y2OFRvLVFfN1UwSHd3YTg?oc=5",
-   "title": "Why Congress Should Tighten AI Chip Export Controls After Nvidia\u2019s Scandal - The National Interest",
-   "source": "Topic: export controls",
-   "published": "2026-11-20T16:43:06+00:00",
-   "why": "Congress is pushing for tighter AI chip export controls after the Nvidia licensing scandal involving ~880,000 advanced chips sold to Chinese firms, raising supply chain risk.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3VtWEFIZnZSalVUZWZabUJGMHRtMGxCTFFGckNyTWVCek1hc3J4ZTFHSVpHb3RNMFF0WGkyTnp5Q0xxSThlc1BSVGEzamt6aVRvTHNkdVJ1WWRJSDM0eHdVdkFtQW5CLUtFT1Y1YkhBeWU3ZGlwSHUwOG5KV1hVV2QyVm9kTEcxdUFFOEVfX3hwZ3JwQjFrQmR3eEZSdzl5MEV5cHljdkxOaG9KMGdYYlh1V0JRSTRGekhEcmN3?oc=5",
-   "title": "New US Chip Rules Threaten Pain for Southeast Asia - Bloomberg.com",
-   "source": "Topic: AI silicon",
-   "published": "2026-11-21T11:45:01+00:00",
-   "why": "New US chip rules threaten to disrupt AI data center buildouts in Southeast Asia by restricting chip flows to the region, expanding export control impact beyond China.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc1M0YldBWlZ3UFh2Mms3YTAxZnBSVEgtWExlMjhBNWNDSHo1VjBfZ0dyaHhWdlE0VC1kX05CNFZfamhNZUFodThvbVIxMmRKWVotYkQ0aWZjOW5ZUGtldXV2Ujl2WmlUZ25JTUNKeExVQmstSjVXakU1ZE1oZzR2YmRBbTA4NTNvNlZwMlJla0dRYUlOOV9udXpxV3FhOVFxaUd5aWdXd1plZGR1QkJyb2FzcG9wWXZlU1E?oc=5",
-   "title": "Microsoft becomes the first company to announce it will use Intel's EMIB packaging for Azure chips - MLQ.ai",
-   "source": "Topic: advanced packaging",
-   "published": "2026-11-20T16:10:34+00:00",
-   "why": "Microsoft becomes the first Azure customer to publicly commit to Intel EMIB packaging for custom chips, validating EMIB as a viable CoWoS alternative for hyperscalers.",
-   "topic": "packaging",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21QMjlHSzlJTTZaYmkyNmNrX1VLcTZ6WjNfemJMMUY1NE1jTU5nSW1YTXJRRm1CYjhWWFdjbTF4N2F4bXh5S3g2dkNQdnpFRFhqanVLdlNySXVZcVBvckpRQlBidjJrekxYbldLNWtXS1hzUjE0TENmcTBuNHVsSzdueGVNdk51Vy0tdjhjRktJYldMWWJReXdVS05xd1JCbmxuRnhIRVh3WjlhT1NLbTlBR2g?oc=5",
-   "title": "SpaceX reportedly completes $32 billion AI-chip debt deal, mostly yielding above 8% - Superpower Daily",
-   "source": "Topic: AI silicon",
-   "published": "2026-11-21T10:33:40+00:00",
-   "why": "SpaceX completed a $32\u201344B debt deal to finance GPU procurement, making it one of the largest single AI compute financing events on record.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXlYd1J2emRISTAwTHZ4SnNkdHI3b2phcE9wTWx3bEg5RGJKUGdnbWpuc2NBb0xRM1V1NkJ6Vmc3QW80UnFHd19GYWE2b0NKUmNhdFA0RWVLeEV4UmExX2JjUFVORHJOVEV2bndzQnQ0czMyWVlvSE1SU0tyNFE3eUtnZw?oc=5",
-   "title": "Senators Introduce AUDIT AI Act to Require Disclosure of Off-Balance-Sheet AI Compute Leases - CASRAI",
-   "source": "Topic: neocloud / AI compute",
-   "published": "2026-11-20T17:17:11+00:00",
-   "why": "Senate's AUDIT AI Act would require disclosure of off-balance-sheet AI compute leases, adding regulatory risk and transparency pressure to neocloud and hyperscaler GPU deals.",
-   "topic": "ai-infra",
-   "tag": "fyi",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T12:59:48.260511+00:00"
   }
  ],
  "seen_urls": [
-  "https://arxiv.org/abs/2611.24234",
-  "https://www.bloomberg.com/news/articles/2026-11-19/california-probing-if-nvidia-misled-investors-over-china-risks",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFg1MG9sWllMbjh0TlZFRW5ZRlRXQmhXZktsOGoyOUZDTEJuU1hPSVdzelFGdW1wOVY3bU0wSURPTkJ1RzlUeG9oOUJNcHBFaUdwcTROTXVrZHROeS0wVjBUXzNETXhEQ2R5ODVnLWZXVFRTb2Z3RUhlZkdQVVJ0MGxOLVhwTDBwOUF1YS1fMl9EVGt4M1RFay1EWWVQMXBnZGhsR3NwcWxrSTZHTV9WMndhQ1JNUQ?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=15786",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1QxcEg5cGZPeHNHR21VUml0VUNMWm9DSGhwOW1TVU5pTnlfWDBVQWt6RTlBeEE2MHhhZHB2SmtBRjVGQ1lURjJpM0JIV1FfVXBobzVTdGVpNkdEMUJHUndobTZMQk9SVkFCQUxqY2ZyX1JjRzVxSE03TU9lUHBnRFc2NURhR2wwRkhpbmFFY1B6RXo4SW5YemJyUzBEMDdVcy10QUluQdIBrAFBVV95cUxQM0NmcnZ4UV84Q1ZXYmhUYkU3WFJubnZockNQOTNvZ2RUaG4wamtvSWVSMW9xZms0N0g3TXBfQjVTeEhMV0NTWGNsWkhLcGgtVUpBNzBCSlFxdng1dTZ4N1Y2cUluRkwyZU4wZmtQLVBEYk5jV1lEOVo0RDdvSDFCMHdTTFNiTlpWYTN4ZmgxN1hCbXN0NC1aMW1rZkhvSXk5OU5FaDFLV1JDQkN1?oc=5",
-  "https://www.lightreading.com/regulatory-politics/fcc-votes-for-final-rules-to-improve-drone-connectivity-and-in-flight-broadband",
-  "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-  "https://wf.coreweave.com/blog/why-leading-ai-teams-rely-on-coreweave-mission-control",
-  "https://www.globenewswire.com/news-release/2026/11/19/3406588/0/en/dnv-study-highlights-ftc-solar-pioneer-constructability-and-robotics-potential.html",
-  "https://www.globenewswire.com/news-release/2026/11/18/3406142/0/en/asus-empowers-businesses-with-trusted-ai-solutions-at-microsoft-ignite-2026.html",
-  "https://www.prnewswire.com/news-releases/silicon-photonics-manufacturing-equipment-market-worth-12-13-billion-by-2032---exclusive-report-by-marketsandmarkets-302945115.html",
-  "https://www.prnewswire.com/news-releases/stratolaunch-appoints-experienced-director-wendy-lane-to-board-302945633.html",
-  "https://www.prnewswire.com/news-releases/zestys-autonomous-kubernetes-platform-now-spans-compute-and-gpu-infrastructure-ahead-of-aws-reinvent-2026-302945898.html",
-  "https://www.datacenterdynamics.com/en/news/everpure-revenues-surge-51-as-ai-demand-drives-more-hyperscaler-wins/",
-  "https://www.semiconductor-digest.com/euv-tech-appoints-dr-ted-liang-as-strategic-technology-fellow/?utm_source=rss&utm_medium=rss&utm_campaign=euv-tech-appoints-dr-ted-liang-as-strategic-technology-fellow",
-  "https://semiwiki.com/ip/ceva/375820-ceva-and-mobilint-bring-physical-ai-closer-to-everyday-devices/",
-  "https://convergedigest.com/delloro-ran-3q-2026-strongest-growth-five-years/",
-  "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREdNc01RRHNCZGZvdkM2NlFMb0VwbmJ4MnAyaVlOSHgxOEpLejZtU1BwdEZyNnJsQlhtWERVUEhDQ05zMFo5R2t6VzZpTGtrTHMzM1d2bG9WTHZucWg1UU1LN3pCY1hJRS1udFlpblBHUU50dzdNSnliVHB1V29ZdkNGd3NyRFdlTkpmNHpaYUJVQjNkSVUtWA?oc=5",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTZNUWpfTzVqRFg2bWpCbWVtS0x1SC1tMEVma0xkNkt4Sjh4OXB0cHNZdUtoUXVEMHlDWlFMQmNJcGRuYmhxSjlGdFhfYkRlSFo2SVZqS3hKX2twYW14eFI2ZTVRMnM4dHVFRWFmQmNEeWNyenc?oc=5",
-  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbU9yeFJGQW92N09NcDNndnBaR1BxVFlxX1Q2TU8yWGFKNVpKbXlEZEFrUnZNRHJYTnhFNVBadTZWZTNLc0NPSmd1NU1ZU29mVDZtZ093RGtGNkplSmFqSHZlanlIa1pRX3NmYjM5djJENjRYUXppZG9ySEx3RmQyb29HN3NiSzlyTWs3akVyckF0SEluWFBfTUxZZUxlUzN1R3JKN3dkUG1xT09kMUJNUDdXZUFBQ19PRUdZWDlfd05EX0tYZFlrd19aRGFKblI4U0ZYbVBRTlN4QXJObkx4UDdCd3JlOEgwcTV5LTlzWjA?oc=5",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHBwaTNEcUhVcC1PcUJxbFdYVVgwMl8ybHJCWExQOC1iSVBQQUt4dzRwVWRJQUFCQ3BheTFwVzlVS1VXWTF2RUFZd2JqbXlVcnh6VHEwX2l2NVpzdFBOLVdISDBwbm1LdzNMalQ1NkdYZWowYVhjQmQzcW4xcnBTRl9mUUJEUHFVTV92dEtielJjWW9fQnltZElRaEtKM1ZVcG0ySC1iWU9sVHc5ekhmdlF5TQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSjc5eGRydVhpdVN5cGlubktPQXAzU05rVkhtUEFqeGMxbTdCc0x5MmJWNnZFbHFWYldTcXo2MmxlOEMxUzN6SG1iWDhQVkRHTmVMVk9hZEZkMmJfT19EamZKTzJIV29sUnJZdDljWkRMSW5NNDltTkFXakNuNHVhVGhVNUhEVlJaWTVRT3NlS3V5aVFwbEFOSVU0SEx1Rm40bzBlY2dLcThqR1dibXQxUm5pY2hUTjRIZjJqd0pLVHc?oc=5",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2VNUUtNSGd1Nk1TbXZaWmFuYlhESUV0UlRXOWNXSGR3RzVQbGNaX1BIRjZOYVR4ZFdjelR1VEJ5YWN3b3g0azJ3d3RVLTVtQ012aTltNDh1LUd0Vy05WFhoWlV0YUNsMVNiREdkLU92QUhOWjcxbllaTk12cnd1Z0dHR01kbHZ5RTJveF9GX1JsY0ptX1E?oc=5",
-  "https://semiengineering.com/detachable-fiber-connectors-pose-new-challenges-for-photonics/",
-  "https://www.blocksandfiles.com/ai-ml/2026/11/19/storage-news-ticker-19-november/5311097",
-  "https://www.eetimes.com/shaping-the-form-function-and-future-of-humanoid-robotics/",
-  "https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan",
-  "https://arxiv.org/abs/2611.23959",
-  "https://arxiv.org/abs/2611.24437",
-  "https://www.bloomberg.com/news/articles/2026-11-19/uk-court-rules-for-apple-in-user-data-fight-with-government",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXctc0ZCcnJ4X3Nqcm1qTGEzM0dHY29CX0dkYXNOcnBSdHdFR211RXh6SFR1LXhVMGNZbVJJZUVnX0Nyc0c4UjREa0I0SmZxOG5zc20yWFdJMy1FMTVma0VDakdtZkUwMVhUT1VjS0k4dmJGV0tWbFFkTnB0MHNFdEQtYzhnczQzczBFMld3Q1NRM0dVbmJKQUVWRTVmWEU0bnR6NWhEMFktOVBvSHFXbXBDRjI?oc=5",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3VqbnV1MzJhUTVfQzlfY2kyX2gzdk1FU0lyNU15dWhzVk40ZGNtRFlPaUFlS0hYeEhZQ0trUkdMUV9OQmIwZTE5aWliLVVYX0Faa2cxUUpjdWw2TFE5OTBCSnh6d3BqWnA0Znc1MV82SnpMdGZVQzRPXzVXcDV5X0hrckZ0TklGQlJmTTdiOFdob19wajZDT2dnUnlhNEZtVkhKMllQZ3R0U3VhOHdOQTl6WU5kRTNieHZqWVIyQlRERms?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=15787",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RUTNTUDlUZXE3REVVa29BdDF2ZEpuU05qcDhFR0VRdzVaSzlCZjk5eWpJa2tEYmIwWnNxNWY5elh1dlBmM1NxNHVGNHJNejhUcy1qUmphUQ?oc=5",
-  "https://www.lightreading.com/finance/dish-settles-with-american-tower-but-crown-castle-left-out-so-far",
-  "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
-  "https://wf.coreweave.com/blog/why-general-purpose-cloud-platforms-throttle-ai-innovation",
-  "https://www.globenewswire.com/news-release/2026/11/19/3406506/0/en/nxp-semiconductors-announces-quarterly-dividend.html",
-  "https://www.prnewswire.com/news-releases/creality-debuts-42-line-raptor-pro-max-a-high-performance-handheld-3d-scanner-for-faster-automotive-capture-302941423.html",
-  "https://www.prnewswire.com/news-releases/emerson-and-databricks-collaborate-to-bring-industrial-and-enterprise-ai-together-302942422.html",
-  "https://www.prnewswire.com/news-releases/epsilon3-launches-preventative-maintenance-to-keep-complex-hardware-mission-ready-302945740.html",
-  "https://www.datacenterdynamics.com/en/news/nebraska-isp-vistabeam-to-merge-with-mountain-west-technologies/",
-  "https://semiwiki.com/semiconductor-services/future-horizons/376470-the-ai-chip-booms-uncomfortable-arithmetic/",
-  "https://convergedigest.com/de-cix-gta-vi-33-tbps-global-traffic-record/",
-  "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlJ0YXJrSnkyUTZTaGptM293ZG5ZLUJiUlBlODQzS0U4bEZ2LTV0Um1EWGJKam5NbXA1UXBBNW1Sb3pmMWp3QU9MMVpqaXA3RV94UUpWRU12WUJaMmNfSlpBV19VNDVYM3JuYXpCM0RtODdDcFg4bDZwQmMwMlJQTi04SmFSdm9PV2kxcGRwRm9HTVhqb0FqMG1jSXEtZw?oc=5",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2M09IamJvQ0VITDdBb1k3WGJVRHgybGowZkJxVjRPODJjRnVRNTR0SGZ3TVRnSmhua1NHbUdoa3RQb3c2WktkdVZFa202SFozcG9id3pnNWNYNlZqeVplR1JDWjZLWkpIMjdqRGl5azk2c1ZEc0E?oc=5",
-  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd05Pb3oxWFZhWEptcUF4S08yTUw0dzk0STk4TUMzQ2tKVFZ3M1ZKNXFzckpTMEc0VlZsbkU3TDRSUEswX1NOZnJkdGNkekVmcUg1TzVOc0ZteUdRS0FLbTdCM0xjZlRsbjV5cTdrT2ZGTzY2RmxRQmxRSk1IWFZ6dkdhY3JSWDREUW5wU2VBUy1XQlVpcmF3WWVvNUhQczNCUDFDRS1iYW92eGtRWXZBemRZcFlUcG9oVkxVQWdWalJaMHM1elVIQ2Mwd3dzcnBFS1VSNkowOXVVdUtxRGVYMmkwelQxN21YS3I2eQ?oc=5",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEFlRFNKN2dZVGZyaFZxWktIXzVkWW5XeGlGU1JiRjcyLVp1dVFFUzBJOHBJTW9nOXozb25RZXFWVkQ4LWhoSE9QWEJZcVRVMlhuWXREdFFwOGpTZk5oX256dVk3UG9PdDhsei02cnE5VUgtbllqR3dMRE1UcENBQmdIaHdTQXY0dTRoUmd6NEJzNFhhRS1fV2tn?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUUtYTN4MjhhNmo3UVAzMlZfeHBmdFdXRkEyX3kyWUh3S2tKaWduY0xSQWxvYlVMb0lQYUZJUXd3dXZZOGxpWmJfZ3lBcmFBTWJXRGwyWVM1YlVjc3pnNUVMQXc5bmFnUHhNLXN5Nlo5b3doS1pQWWtHdFp6ZzR4aFVvZnB5cmRTUjc2d29OcHBmVmREQUp6bTFJV3B2VjNlNmxYX1YwOA?oc=5",
-  "https://semiengineering.com/can-ai-make-its-own-manufacturing-decisions/",
-  "https://www.blocksandfiles.com/security/2026/11/19/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309338",
-  "https://www.tomshardware.com/tech-industry/big-tech/supermicro-sued-by-shareholders-over-claims-nvidia-executives-wife-must-have-known-about-illicit-china-sales-former-chief-growth-officer-cenly-chen-is-married-to-outgoing-nvidia-vp-jay-puri",
-  "https://arxiv.org/abs/2611.24096",
-  "https://arxiv.org/abs/2611.24460",
-  "https://www.bloomberg.com/news/videos/2026-11-19/former-playstation-exec-on-grand-theft-auto-vi-debut-video",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMG9fNDBrMVlJakw0Ym9RT01aRWVZeENpWmx1UFRnNmJrRE1QbWZ6bG90M0kydVNWdWRsVHliaXIzTnhxM3RCWUVVY3pHT2dRQktkcW1hUVc2N1RrZlNOMXkxSXBUZVRGdXA2Sk5JVWFhOV9QUlhMbXJOd2lKOGxpMGQ1azV2enQ0djdXQW8tLWRhUmY0aUlMaFgyeFo1Y1FmNnZZaTZaVlE5VGhsdFVMdURqMU1mdw?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFhTcEs0ZXJTOXhCWUVEQlBXR3BaeFdLVjdiNkNXdVFrNWtaVjFJRVc0cTcyRUJBRXBqV0JZUHUza3I0TndGYzZRX3N3eU4zR3plNl9wUkR5VU1FQ0phSjZEODlXYjJYQk5QaVRoTFotemhuTWFwSkhrYzFfNE1tM0JJNlBFY1BmNFNhS0FTeURyaGtHM2xJb3VoRE5LY0I1SVUxeko5dDJvRGlGam1ITllSRFU1OEV6T0tF?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=15759",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03eVd2aUhNNTRzTGFBQU9TR2RIYmxESDVCREV2TzFkcHJfbVMxQXhLOHZ6b25TX21TMnV2TkdnOENHTk50c3lnUWxrcEFJQ2xRbjNCdk5hWQ?oc=5",
-  "https://wf.coreweave.com/blog/coreweave-data-center-operations-built-for-ai",
-  "https://www.globenewswire.com/news-release/2026/11/19/3406444/0/en/smartkem-inc-announces-reverse-split-of-common-stock-to-support-continued-nasdaq-listing.html",
-  "https://www.prnewswire.com/news-releases/chip-stocks-split-from-their-bellwether-as-leadership-questions-linger-302945578.html",
-  "https://www.prnewswire.com/news-releases/getac-expands-os-choice-for-highly-regulated-industries-with-red-hat-enterprise-linux-certification-across-three-fully-rugged-devices-302943024.html",
-  "https://www.prnewswire.com/news-releases/el-hongqi-ehs4-listo-para-su-debut-mundial-en-venecia-la-elegancia-oriental-llega-a-europa-302945078.html",
-  "https://www.prnewswire.com/news-releases/bluetti-ruckt-flexible-energielosungen-fur-die-notstromversorgung-zu-hause-sowie-fur-outdoor-abenteuer-in-den-mittelpunkt-302945794.html",
-  "https://www.blocksandfiles.com/security/2026/11/19/sponsored-ai-powered-cyber-threats-are-changing-the-rules-of-enterprise-recovery/5310537",
-  "https://www.eetimes.com/geehy-launches-the-g32r502-1kw-fully-digital-bidirectional-energy-storage-inverter-solution/",
-  "https://www.tomshardware.com/pc-components/get-an-rtx-5070-for-just-usd839-99-a-rare-savings-in-the-gpu-wasteland-msi-geforce-rtx-5070-ventus-2x-oc-12-gb-is-currently-on-sale-at-newegg",
-  "https://arxiv.org/abs/2611.25116",
-  "https://arxiv.org/abs/2611.24962",
-  "https://www.bloomberg.com/news/articles/2026-11-20/japanese-shares-slide-amid-uncertainty-around-the-ai-trade-mwo9cqcj",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFc2aVFVeVA4TFl6NmFpVE5ZakdYNlpvbXFSUFR2bE5wNTVUSWdNa2FabzNTM3M0cXQ2ME5vcDgtYU1KV3VQSEZIaTlLM2NLWFJZU243NHBYNXNGMnBGcjVhMjZ1MFd6a2hmejBRVmpmSWd6TndFUnNHeEtuUWQ5Skx4aGJHdDUySjhwYWxmdzhqWWlZTkZNRkNyYUJ0T2c1U0laTWtIZXJiSzZkem96QWNOZUlCUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2RGU3lYLUtMZ2FwZzBEU2hlcmRDbWV6c3dDRU9OYTVzU0pSa0xzeUpuVk9McG9lYTBKdEcxZEtRY0JXbmZ3dDJlZ2xiVG5Ba3pDdkotNXBIN3Z2a3hqcHdlUlNFekh6REp6bWo2bW1sS25mTUJWUDlqU3UtMU5DRlpERQ?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=15772",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdWR2Qk9WSmJ3VWQ5SVN4SXd3UzlUUnR0RDl1TUpRODctQTJqZTdsOVpKVUVzUmwxMTd1eUNEUWVSV0Z4dFF0bGdGYlBhYk9abGhqZ1A4bjVscWFyZ0Q4Qk9oTGhNd1BWME44QXdBQnNJY3ZhYlBveDJHSE9XSEFpcW04dy1PSHRDUUVVa1dKVG01aFd5ZFdUUFFVMWhUSmp1WjhrNXQ4Ti0xVEZnMkhMZzhqSjRhWmhOUHcw0gHAAUFVX3lxTE0taEZ3YUtUZklsbGZBckVndnFDM0pqVzdSbGJrbEVDeHRYY24tSEJYUFd5U21Nd1pDYVZ4X0N5ZGYwR0ZMcDFLbWFEVXV3al9PS0NXMW9vOXpLd3RHWnBNVlNETjVzMDNfeFBPXzZvUXNCei05VUJsTmFUUzBuQkI5ZFUwb2psUE5QTVEzRGdrcThVV1Rvc2szQ2NCRkxWTVJoaWhOSzhKb3pGVE1EZ1dvTkV4b0JoWm0tNHlDS2VERQ?oc=5",
-  "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-new-leadership-3/?utm_source=rss&utm_medium=direct",
-  "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-12/",
-  "https://www.globenewswire.com/news-release/2026/11/19/3406291/0/fr/riber-conclut-une-commande-en-asie-pour-un-syst%C3%A8me-de-production-mbe-6000.html",
-  "https://www.prnewswire.com/news-releases/xinhua-silk-road--yunnan-tin-group-stimule-linnovation-pour-accelerer-la-modernisation-industrielle-302946558.html",
-  "https://www.prnewswire.com/news-releases/longsys-et-lexar-presentent-leurs-solutions-de-stockage-ia-industrielles-automobiles-et-de-peripherie-a-electronica-2026-302946434.html",
-  "https://www.prnewswire.com/news-releases/pulse-et-grid-hiby-digital-O-cyberpunk-2077--precommandes-mondiales-ouvertes-302946449.html",
-  "https://www.datacenterdynamics.com/en/news/pdg-and-stockland-file-to-develop-sydney-data-centers/",
-  "https://www.semiconductor-digest.com/boston-dynamics-globalfoundries-expand-robotics-collaboration/?utm_source=rss&utm_medium=rss&utm_campaign=boston-dynamics-globalfoundries-expand-robotics-collaboration",
-  "https://semiwiki.com/semiconductor-services/accellera/376235-pss-3-1-opens-new-possibilities-for-hardware-and-software-verification/",
-  "https://convergedigest.com/sc26-news-rodeo-quantum-slurm-800g-photonics/",
-  "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmR2WVJNTXRTZ3hWaFdLNGgtMnFsdUZhQ1NMeDJJWVo3aTZOTzNzaEhIQ1FuZEhPUDk1aHEzZ3A3eTdkT3ByRm4wQVhHYnl5bW93TUc2aS10OFpTNmtjSlhXYmVHekt0M2pkelBpQzgtQTdOMkVfWUNlX0dOSTk5WmE3bjlpakcyWkhmbkVkYjBYMDRiOUJkd1VuTEE5SmRRc1RVTXNuRUM0LUJ5WmFlWVliUW04c2VPYi1maHd1Zw?oc=5",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDFWckxLQWR1Q051WXY4WHRiMlRVUlpvS1lfNDM0eVVtdThrYWVNWGphbjNXQ0N1ei1KMGpkaDZVQndTQzZxMllFOW9OUUpwYkVWUUp0VVo3MzlIaS1FSENvOFloQmtaNlB6ekw3VE1Idy1OekEwcmtJbTk3aGlrYmtBbC14QXI3UnNpcHVvaWxwQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb3hlcFlzN2t5OWNwbTNWWGcyVlRrR01sTGtSWUpwZXFSM05TNkwzbk9rTnRTMG9BUk1LeVpzSnBSUDZjdVMxNjFGRjJDcXVxSjBWU1VIU2N0V1NMdkNmaU9UbmxyTlkxa2U5SGVFR091bjZhZVNpcERiblF2MU45YmdSNVRmb241TDRQYXFaeXdlazlxNlNnSUl0b1o0OWpfaEpTWS0zaUI5QmkzaWFXYmVlT29GXzlSTm5sV3VmSWtSdC1xRWVqY0dvZmFodUJHWTlXTmt2TUxpU01YOUJSTFU3b0dBWkpJ?oc=5",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrTG1iVFA2SlFKU1l4UENmV3JBNFpybUs4ZUNlMDhYZkhPNkF1NmJucFU3TGlPSjBfUC1RTjRLazVYVjljMDkxdEdMOEdoOFFMbFM5SjhPRGtJVG0zWFdBekk0REJMNmJJOVdHMDBJNFc2eGpzWnhNdHg5QU5xZw?oc=5",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoX0QxXzVDaWVGTmVtcUl2cVhIekxHMmt5ZXd1M2VXYUp3RGduOWplbUJOTmY5UkpWOGxuUUZ0bm9QN1MtWTFUaVNhX2lERmtOX3gw?oc=5",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejFXTDJBME1Ob0JaeWllT2FidzBzdGFNenFwSndYV1FiZnpKZHd1b2RYcUpoeW95TzBoWF9QNUNzUDJQN192UnplTUhCZGM4ZEJrRDRjV3h2TWp3Mko5Y3E2MVA0WGlRcWpXakgzc2RmbldOSFlMdHhvZkcwTjh1eE1zelVIZG9zdjlQYnVncEpDMmc?oc=5",
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTm00U0g0TUk3YmliaTBDOTlLT3pwTV9XSVFCYXJxWDVOR3BSYm93ZVJPM240aHpqenBqdnc3MnNURGFRZ2JVemRDU2MwS2E3cnZtdmRTblRzaDAwczlJ?oc=5",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GSEFfdENDenlpRWxSSlZ2S1M0d0pDVURzd0pISldETzUwVWdUdkx6NWR6clllbEFKaGRXakxZdmZQR2p2WU9aYnNUT0ZYZHBpcGtVXzdpcm9KWjIzalJtdHNVRzcyZ2xIdWcxSzlrWmVMVzJCYWc?oc=5",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGd2ZFVOMWNvUi1IWGcyWEZtWHRUcjdiLWQtNWZlUFZpazJnOEtWbTdTSU1Mcm51eFBVRl9kWEtSTERJWkh0cVREaFo3Y1UtQjhUNEJPMl9GT214WWhFQmZXc2RoamJpZWhiOUpIZjNWaUVWaXRpT2M1TnY0S1g5UWZHVGdVSjNrbVAyTUhtQzhxUVZEdl9SVUU2MG1NR242QzdnWVlzTWZxc0pxbzFQSlBrWDJIblBK?oc=5",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmh3aE85bC1JODRZeTlCSFhmazBFNndtOVM1UFJoTEtySjNkcW5fZzBkY2tza2ZZbWF4MHVUQW4tcWxGYzVfTHdXZ3gxZGU2dkV2OTREQlNmTXIxRHhhTEdYamNkSmpDY05nZTNRVUNmNF9penpXWjV4TXl6aTVneFczS19LNVA3bm9wUG9vWE5oZVJJQlRBTFd2d2M2ZFU?oc=5",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVndkdXFmNFJBNzBqQTRObUJuVWtPRnhiLTlKSERpb2c5X0lHdXZBYkFCbzMtRmdybENXeG5Qc0RhS0ZUbGJFSlo0YTF1UmlrcWFZRE5nRjM3dUNodUdVaXRZTTVJVTQ4T3NVT3IzZ0MwQzJZNDdWOEtIaVRNakdINmVVX0lnMURMOWQ2LUtWR3NrM0FWQmxNaWZ1VE02UU92clE0SmNpWExqbWsydktHRW83TlRkMkdxWXhlY1p6UzlUVTVD?oc=5",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGpITU9wUEpYYUFld21TM3pYSmhDbWtDSmlvSndncDc2WHJwOEF1SWNFNXhPZ1ZVTDhSYmk0b3NUdWlMbWV5R05CUXVPekgtVkxhZHJMa3RRMkh6V2hSUlZFekhhbTlacjh2OFVxQTI5eXAzYVNQQzlOOUs0YjFvMVVTNXVxb1dCMHY5SEg5M0RoaUNFT2pWQw?oc=5",
-  "https://www.tomshardware.com/networking/routers/score-tp-link-archer-with-full-wi-fi-7-support-and-10-gbps-wired-networking-for-incredible-55-percent-off-its-regular-price-be9500-router-is-now-just-usd89-99-a-steep-discount-from-the-regular-usd199-99-price",
-  "https://arxiv.org/abs/2611.25155",
-  "https://arxiv.org/abs/2611.24992",
-  "https://www.bloomberg.com/news/articles/2026-11-20/asian-chip-stocks-slide-as-anthropic-ipo-fails-to-dispel-ai-woes",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzdYX3ZjQXUzLVNFb21XSHhaMm15bnQ1TzdjR1JKakNPc01QU2gzRFlsYWRtSDJoVzBNNVpKWFBTUTlzZTBrYnNtYldYQm40T0ZzM2pERzBXSzZzb2tuTGE1TVA2ZEN5WUpuWXd2Ty1ZMmNTWUlITjQyYmFvSU14Q2NMS0xIdUxfcGVlOUpzSkZpMlptczBEazJsM2tsTDZpX2xDZVBmcTFkb2RfNlV1RA?oc=5",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxORTBuejlwS3Nua0szT1dTbnYtSElZYjI2RUg0NnRsVHNlOW1SMTBlUFIxdmtVcnB2TFd0N19aU1RlbzVWREhqYnZmWF9HRG5odm55UUxLMnJzckZpWjh6UHdrZGtZNlBIMVh3cU1QcUNIQlZRNXJMTW54TjdkaVdGbE9yVQ?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=15771",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mLXJzVjlibGlhUmJvem1kRjBZYmFQNjZ3SEtfdnZGaUxGZjIzUlJHVFhSTVRpZVhxU3l1a0YtM20wRkRqMTNfRWY2RTUyajQ1a3RzVm4xSQ?oc=5",
-  "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-11/",
-  "https://www.globenewswire.com/news-release/2026/11/19/3406291/0/en/riber-secures-an-order-in-asia-for-an-mbe-6000-production-system.html",
-  "https://www.prnewswire.com/news-releases/sourceability-appoints-clay-schaper-as-chief-financial-officer-302944700.html",
-  "https://www.prnewswire.com/news-releases/huawei-unveils-financial-ai-scaling-capabilities-at-singapore-fintech-festival-2026-302946445.html",
-  "https://www.datacenterdynamics.com/en/news/anz-migrates-17-petabytes-of-data-to-aws/",
-  "https://www.semiconductor-digest.com/construction-of-a-new-plant-for-ald-materials-for-advanced-semiconductors/?utm_source=rss&utm_medium=rss&utm_campaign=construction-of-a-new-plant-for-ald-materials-for-advanced-semiconductors",
-  "https://convergedigest.com/ciena-luxquanta-sc26-8000-km-quantum-safe-network/",
-  "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbHFXRnRKZ25ZU3l2dldEN1lUOHMzbDBqYUt6NE9VMDNhYUo2d0ZpbkVTTE1NMEw3QzVLUzJlRDN3WERxZFB5Mlp3ckVjLUNoVEJoQzFrTVVzcVhvcy04NzNGb2c3akVZQXBpNm0zV1RZSUNmbjN4R0xYYldNUnRDOG9MenI?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmtGSGVTNm83ZGl1eXRRb0JBZTROdG01T3B2SWNmV1c4NGI4Mk9ndHl4R24xN3RFdHFRUDBZMlE3MzRvZWszMTZnTnVPd2dBY2ZlZTlsUXJGU1c0c0lOSDh3YzZSeHRNbm1hNEVkT3RrNXV2RFF5NXpUSTV3NEpmanBvcHYwU0lMQjRHMjhtS1EzNnhIVFVXdVpoVkktZ2V4MVZ4MGtWZU1XZ0hnMUhhNC1sWnhKc1AxbGp3?oc=5",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjZ6clZHX1Z6QkhFS2xfa2o1OHgxMDZ6QWU5OTM5eEIyTnJ2aHZucm4tTGd3c3lsR3JsLXhqTmcwQXJfVURaTnhSZGlWbTZVY3VVMmNaZm5yN3AxbmpjVGN4WVRpaG9rSW11UjdQZ2J5ZVc3c0hFVjZXSDhuQ0FIOHE1LU9MVFJCMHNQVFZQV3FLdlgwR1NWc3A0TmJTa3pVOHd0QUthS2RKS1FwcnNxaUV0T1BBc1RNRUNmNg?oc=5",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSS02aVFoTnNFSHVQZThCaVFoem5GQnd6MkFZTGtnMUxSVFFudHQxUF84VkVsRGs3c0RkQmtPQi1VeEZjZVBramI1RGJvSHdJVjFFbTJwSjQ3RC13Q0FEbHFUdXh3WW5yZkU1cDBzNFBaVm9tVHFuaVFFRDU4WmxlNjVHOFhVRmdCRzNoTXlJeUpsODZIOHc?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3E0WWd6ckIzek9CczJ0ZEZuTk1pcTE3RUpRNzJJSWg1bVdmX2dqZXBSR0tCd2I4VHk5dWx1ZjRHWng5RmI0VXFGSHgtblF2d3B0UkptVDRNa2pyNnZtVWNiUEFlSjZTQWF0QzFqQWdNRmpfalEzbWx3ODAydDI2TGNqeWw2UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVkaGNLYmRZZ2NqUm1DakVZNjltZDVsaGJjNGtzai1jaWVxY2lYMjlpRndMNWItdHdPeEJyelFSMU1KTlJ1OTVWUE1TYW00N0NpNXZTZlNyZVZBTkpBa0F6T0JWS2JnRWJmVnJxNG4wV3dhNVcxZjBvaU0tbEpCTk5YY3huQklCN09DdzdwWnBsd0RfcUtjMDBLeU5HcHNQX1ZqZEdWeDE?oc=5",
@@ -6588,6 +6381,125 @@
   "https://www.thelec.net/news/articleView.html?idxno=16125",
   "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kZzF3bEZBZndXU09BdWZ5TENJZ0xpOUV3dEhQZm1DR0pGMlk5Q1I5cENicjRFV2xFbHlwRy1oZER3bGhhQXpOTVBuWkM4U0lmWlFoQmZsS1BsRWF0Q3hPc1dR?oc=5",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQR18xRG1SOTZHZS00dDdkTkZPQlJvT2k3bTFLOGVPUzNOemw0Zm50bWdfdGc5ektrUFJPYjgwTXVBMGhfX3FSb28xOEVCdjZIQnRveVBuRW5mUW5pcUJGUnB6UEFLTGxFYUt2QUtBZ1J3QXVQUWphUTc3LUIySVhzQW9pdDlVR3R3X3EzNTZWS1A4WXpxM3JRMElQWkdPUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQR18xRG1SOTZHZS00dDdkTkZPQlJvT2k3bTFLOGVPUzNOemw0Zm50bWdfdGc5ektrUFJPYjgwTXVBMGhfX3FSb28xOEVCdjZIQnRveVBuRW5mUW5pcUJGUnB6UEFLTGxFYUt2QUtBZ1J3QXVQUWphUTc3LUIySVhzQW9pdDlVR3R3X3EzNTZWS1A4WXpxM3JRMElQWkdPUQ?oc=5",
+  "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+  "https://spectrum.ieee.org/robot-sounds",
+  "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzVtaGNuVVE1Y1Z2NUJKTjc4Z3RoQ1B4Y2FtM2xWdm5qZHA4TlhIWE14R0ttNzNyMWRjYlItNktHZTFNTTl2T1J5YVBjT0Y2R3l1MHFva3Jpejdaclh6MzhVTm94ZU1mVnJwa0RjSnNKSkEteDdDa1B4N0dKSXBFdk0xVXhoNks0R1ZyWDlKNVNJcncyendkTTlSb2ctQ3JPcUVOV3JzRlVuTXVCWHdj?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16203",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ZjQVEyYlA1SkUwZDU1Sk1nWHVXWThKbmpxc2JGVWs1M0g1Y052ME8tNWZXazBtV2h4SXV6TXN5d2k2X2dpWjdGNVpyRHlRLWVKdlk2NERndEN4V2hCdVVzc0hRWmk1cThYNlZGdkVSeFc0XzNSVVlUZGZqWWVUTEpDUzRMU2J1b29wUzdJSUk3OFJhdGZ6ZkFoc3BUTWkzWFp1N09wclVEVXV6WXN6TnFqUXdIQUNDWmxETjlB?oc=5",
+  "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+  "https://ir.vishay.com/news-releases/news-release-details/vishay-intertechnology-products-named-2026-elektra-awards",
+  "https://www.globenewswire.com/news-release/2026/12/04/3415769/0/en/soitec-information-regarding-the-total-number-of-voting-rights-and-shares-forming-the-share-capital.html",
+  "https://www.globenewswire.com/news-release/2026/12/05/3415933/0/en/diraq-expands-into-the-united-kingdom-selected-to-deliver-two-quantum-computers-under-uk-government-s-2-billion-quantum-program.html",
+  "https://www.datacenterdynamics.com/en/news/cellnex-deploys-two-tetra-networks-to-strengthen-emergency-communications-in-andalusia-spain/",
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpVDRyZHEyUGl0ZDE5bzR5TzkwMUdXdHhvcXRvLWtGSzFzbm5pa2ZaRFVkYU83Rkh2QW5wYnRuMWw3X1NmaEJIb2hhM2dRTFdfMUZpZGxUbzl2UUVad1ZQcVYxUEZpZzQ0Z2JuSVdteVRJUE1J?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVM5VERsTklvZkZqN2ZmSk56TTNWUi13eXB4WnljTlU4eWFjVUd1V084VnVNdkpsNVdFNjhuNF85QnF3aHZpMnJXUGZIdG9sUjNuTFZ4dklJdGhLaWtJQmpIU3JINm1ocjNaTTFRV3pNLVVDTEdZZ3hkUmYxMEZ1YlNsUFNJRmpCWm1YbzFwYUZrb0ZpWTQ2OExGM1FVX0l6LVpwNUxYUkhDUG9pemhhX21iOA?oc=5",
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXp2VGlUWHplSkprLXVGYWJlNVJNbHRzS2NmaHFnT1V0Wk82M1k3VHVfZDFKazhSaVZFekppVzFZQjRYdVU4Ulg5MWgyVEFKX3BNMFpZNDFEUE5XaDQyeWk1ZlhHNWFwYzZudXFEbjlWUGZOaEk1U05mUm12Qk42NXlGOTk0THJkSXhkQ1RSQUUxOEJSTUxHRVExV19DT1pBLXlNSXVSUnFOdEh3Q2F1WEI5dG9wamlFc3BaSTlONmtnZ1JYYkhhMlBhb2c?oc=5",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXMtaU9kdlJDRFJuR1FVdkI4ODdoS1BqUnVNb3VGYXUyQ2ZheThIbTg5cEdVeVpIZEk4UUMwZG1Zdl94SXhna3JBaWd3SXpudkVVSEJrZkVwWXRxUjNsQVBfZWdPYWNfU3ZSc1dLWGpWMnl0X2NFdzF1R29vdHJWU2hBb3h5ZTNTUVdaNWYtZFM?oc=5",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaFo0RG9xTkp2UGdaeVJSU1Z3VG1VMlAyWlppdk9BRmg0R0l6dEtpSjB3NUlCMUlzck9ieTZEMmpBRnJkU05IWmFpazIxRFF5RF94NWJRd3hxV1JVNlg0LU56RVFHMERfNmVVNTZTcXNtYjMxamRaNm5ySVA3b1RXci1TMlpQTGhYNHdqTUFIMTRsXzUxM1B2VzRBQXkwV0ZGbGU5TTZTam04NXlDOUhKOTZ1UUd1d21RZWZHemJwdGJOQTYtOEd5eWVvRDhtZEJGYmdvVXlWcnFpaWRxM2Yw?oc=5",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M003MFBYbVVWdURJaGl0cXotWF9aSVR4VVRQdVNqWVJPSnJBZEJCb1VRZG5SN05ZdHFzQWhDOWtwN2w3ZGt0YXNGRlNUUFBJTU9IMW8yUkpOZms?oc=5",
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd1l3TnJ1YWhKUFdBTGYxVmRKVndsZGZnZmJLbFVfLTg2WUxaTnlTck9wUFBtYzhIZzgxaUdOVnM2c2NUTGxzT2dKeVhFcFA3aGs0U3hqZ0gwMXlSRlhxQWRuaXQxZnhQQTZvRk8xVDNvUVdjRzNuaTlrQWVyNW9ieDVaUV85LWlhOF9xandYXzVqWVljbXdxZVNWZDljMF96dzJKOHRuOEQ2UElCZDM0UzA1RHZUWDRYYW9CNjk1T01vS09uajduSHAwam5hMzI1WGoyYmpENF9uZXRhNk8yVllMeDB5Zw?oc=5",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU0N4elZ4YmZ1SWZjNVRrWDFUZjZXWVY5c1JaeWdNMjFvR1ZPRzJmTVlwWndqeUxsSzZKZHliU0lZbnJqbVNEZFNTUTZhTm1jQURBSGVaYmpRcVJzaTdENzRIYzV5UnozS0dvekYwcFlrd0hVdTREX3JHSzdmRXNzZjNUNTJHODhvdDRRMDNn?oc=5",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT2ctZ0tsU1VBVWlQWlBqa1VSWVpnQ01penlvVkFRNzdTeXRhUi1ibENWcnRRV3d3RDYzOExKWUhfeHdmY0hKT2J5Z00wclhMQUxrejQtbEp4b0FZNVp1OVpKYVV3cS05NDRmVDVsc25xN3RReVprODNicnJsckI4cjg2Vi1BbkozbUNTRkJzQ2pNYW8zOF9qWWc5TExtbmdrbWZNcU1jZG5fbm1Dd085UUs4eWpMclk?oc=5",
+  "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+  "https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16202",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVhVcEF3T2JsYTA1aGNobVZsMGVzX2N1Ykp0MXJaenE0SGNzbUNnQlIzS3QwTjUwSzBycFQ0TlA5ZXVndklHYk96NXhpT0NhdXoyby1PRTBKVzdmdVpMUW1jdjY4MFRJZ0lGNWRybW9DZThlaTdsZERmcWFKdjJkaUlVSjdVX3FUd2l2czNiNUgwb0ZmWnI0OGl6eEc5cFQzQUtsVFJQTdIBrAFBVV95cUxOZ2pXYS05NjNpaFpPMjc1ZmlDUmhQbmE5c09EaFRXNXN5WUZrLTFvTXp3ckxjWVlvUkZvZ1V1UXFLekNlWDd1bXpMdGlLSm9OZkNSaUxBd0tsdWlhRlJxamNGQTlvWHdJUnowOTdXZVhUcElQckN1NDgzcUtWR0VaV21tc2ZYS3BybmV1SktFWk5qZ1Zvd3lreDl1T3dkVmlLNl96SjJxaEJvclN6?oc=5",
+  "https://ir.vishay.com/news-releases/news-release-details/vishay-intertechnology-sieh4800ew-80-v-mosfet-wins-2026-ee",
+  "https://www.globenewswire.com/news-release/2026/12/04/3415769/0/fr/soitec-information-relative-au-nombre-total-de-droits-de-vote-et-d-actions-composant-le-capital-social.html",
+  "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE44eG5Sa1ZpU2E4U2FBTkFKZy13ZnQ5czZoMVo1U2hlSmxPclRlVTNzb3ZpNnJOMWE3c2E1RDMtWWFneWpsNnpjc3lUZ2VwQzhvZHpLNHNaSlBHT05HM3dFa2lSZW82blplNENV?oc=5",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTDVCV1RhUENxVXhzNmdoQ2QtYjRvQnAyNmRLeVIwa1k2dzd0Yk5sd0xDTmJLQWk4bkRWR2ZkazZ4X21iSFBRT0E1RTZBclZPMnYxeXRzS0NCcWhsM0FUSjEwNjQ2aTJJZE5abVBiMGV4VDQzZ2pocWFR0gGOAUFVX3lxTE13R1RUeU5XcWlEeDQ3NElfUHJEdUZOOFJ4bWJ6WDRHc0dEaEF4TkZRSVVESkMxVGd6VTVWMWgxUjh4NjFFWFJ2LUhRT3J3eGs1V2ExTnlCS0hILUVhdUtYWVFCTWhZalF6cS05ZUk5czExZ1psUjhOa3puMHJrSTJZcWd5a1BIbGVwcndpOHc?oc=5",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHNXcXJrOXVhdjNGREVhRVFic01jYzJvTzRNV2lqTWYwOUNyR2ZWY2VsMHAyRUFuWTBOaktQdWRWV2s1NXdJVWVtSlJhYUNPSWNZZVp4aGd5aVM3Y2pxSjk1bHF6RUxJQllMVndsN0VUX0U3bzJmTHZsSEV2LUlHZURBcl93dmxBYkxRaktXbkkwY3F0WmttNmFsbXNPYUt4OWk1QzY5c3g0dw?oc=5",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ncm9SZDNHZXdSQnBUQnRUNm00XzY4Mm02NzhZanpoeGQ3S1dnWGZQcGd2ekNlenE5aVhPOGRFOW1rSGJNZ3A2QllNRUFvanFSSUxxNWdKcnR5VkRwSUlPSE4xWm43RWZDWE9tNVljVVJyZURJc2c?oc=5",
+  "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNEdwVmV5UHQ1SHBmNlE4UHFlX05FcWN2RGctUlFoX3V5UnQtRnQ1N3RDVkdVNUtHUEwxWjExTDBKcnZyNzJNQkVKcVVoQk9VZU43SFFrbHJWMk42LWZXOTRCc3RINTJtaWpBRzY4M3RTQ3lfRmdNVGRLbnJIYVdvb2dnNXJFYkRNdDZELXdKeWh6S3ZWS1R1dW02SFp6a2gxZlQ1ZzlmTzVSM2JWcTdJbGt5cVo1Q01pZzhxYjhPZmdrRnk0UXgyVzdHUzhHY19hSjF6X2NEVVFvTDNnZExUS0Q3TXRUOE9EZ0JCM0FWQ3EtRFctOFE5dmpBMTFwX2IycFkxN0VUdVdWNVFiLVVMNTItVjFCM2NFeEFBQWhKVzNxRDA?oc=5",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY1OWU3UWhiRWUweDNLUUNkOXNEYmYtYl81dXRKUlR5SkFOM2NPT3NIZE9vOE1qblF6b195ZHk2UlZBSUc4TDZtbERNMlIzeng5MVpNeDNOaEptUkdWSjlQcmhEMTQxLUp5SktrcUktUlF4c0FkZ1VGOUJ0M2VDdkNMSndVSlJ3bHZiVjY3ZWEydw?oc=5",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlRWaEIxWmtoUHZETE5wNERQNWJzcU1FUmp2YVJOLVIwVTZLck1FVEw5WlJkVy1LSVNwZEgwaWFkbXB3TjE1b2ZiTzE2SHMzM2ZCVHE1Q0U4alJIVnRVNGt1Mjd6V0l1bFBlSTNWdkkwaU13bUM4VXlqcVh3cG1wWnZZYUJITkJpd3k4OVhBS2VzQQ?oc=5",
+  "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+  "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTZwSVlWT1Vwb0ExNUd2RFFneGItSnQ0MGFESWdnblpLa0tOeFFMdGoteXVTZ0lrZDFrSVRvVFhfMkx5Sm53OUczdHBNNmhwa3lhZVFfMEhwRC10bzk0Qmlxb3ZoamV4VlUtRmdBTkFKUGpDUFQtZUtyMmxIc0lROElpd0FrNnludVFFZGkwMjN0SXBpMVhmbnZWRXYtRTUweEJHT085NGY3WjgtbmxOdVBB?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXlBSjJLYVI0MWtYMmhFQXQ3dGs0aWxHNG94a2t1VmxLQmxtcjVWc3FlOGhtV1ZrTTVYeFR5UGtvZGRlaHNNSmUxVmlXQlIwUkdQMWJLRHZqTlRJMmNWU2pvUzBoNVdBNENWTEI1QTR2NjJWQTByb2w3YXVSelYyNWZiVkRDc3E0ZWQ3WTRZSzM3cGlkZUIzUnM3VUtZa1VFc29BU0s3LTRrYVFzRXp3UXJ0WjZHSmkw?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16201",
+  "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFkYlRheXlROExxVVBtdjVZMi1MYjVEcFc4TDlCNmxhd0t2dFdieXJLM1VWNjNudkhEdU9XdXltajg1RDRuOVdRS0JQc0k2YjVXTENpdEFaN0cyWnF0X09OVWp3cnhPQXRNWllrYVRzdlhsUTc5TDJGQnVXbHZraHV3TTQxaU1naUHSAY8BQVVfeXFMT1Q5QVMwMG82OHZEd29UcjF2MmtxZ1ZXZWRCQmxsdEp5WmdvNkJsWmJQREVRa3F4SWNUOFVjT1hiOXFCXzV3cG9EQWpVdmc2VXA0S3lUR0liNmxKVHdsblVlT3dZMlhPYjFmZkJveE5qZVJpYnNZYTZFc3BkamlDWVBCdmJWNWlZWHJfSkFybFk?oc=5",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTk9kWXpqS3Q3MjRnY3FldW4yZTEyd3NPQl9vR0Q4QV96TGx4bm5OWTd4Ui1hZTYtcVJPd3E0RllER3d2V1N6RzRkUmMyWVBTMkRfcXhzald5REFzS2ZHdHhrSWZBSmM0NnZZa1pwVDhBV2J1YVUzdjlyUF90X21wR01BeU9Ud0FFM1JnaQ?oc=5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY0ZhNkRqNl8wU194NGtnX3AzQW4zU3BoRkNlZFhlU2luZGpSOC1aMk5OSVYxM1lJXzd0bTV4b2tRczZsYmVESnl5UmlENkRIeDJodnFGODRaZS1EVExXQTd2MjRubHlTSEdPQ3B0cmI3aDJ1djhSMkFrS0NNYmt3MWQ5MUMtbU5pemNKZ3pob2c1ck1w?oc=5",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
+  "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+  "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNlZMYmN4S2JTNkRiWkFqN0JBNXRzeUtTZVo1cURzVDZCbHVINXVTdzEzdGZvZkF1SDRrWm1UVl96dGdfZU9ocE4wZXVvRVNiNmZkelc0TUFxbWpwWGc0dDhuTmVFUklLZ3BXOEg1YUVSdFJCWjZ3d3lKbTd3bm1SLWFONjFxaVVoc1FTMWZyWm9zSXQzTU9lSmY0S3hqU3VBYUhVNGlaWGVkVlVX?oc=5",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16200",
+  "https://www.datacenterdynamics.com/en/news/bluefors-quantum-computing-cryogenic-fridge-funding/",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVkxZmhwWXBsQVR3d0xPZDQycS02Nm95c2dFS0hWc293RHlwVDdwWnYwcF9XNnRxLWFfcFBOYUplZUdSbDFHLUFLck9WdmUxWi1NYTJnM29FVkRXeGh2WHVTdFN1eXEzMkZ6d1lRcE5ueENkdERYZldoT3BEdndWSm9fN2JCOG1wYjNEZU5LRlFkOUNC?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3hIeUtCcm8tQnRVRzVvTFlCUGZINFpFUE5DeUxJdHNBUHBDcGc4YzBnZWxQZ2luM2VFU3ZISzNwbjZfZlZzOG5oLWtvbGdSSC0tLTdJOU5TcWUybFZpbGY4R09saUw4WVc5cG5OVndrcUNsaUppU094aDItZWIyVVYyVENPakZXV2pvZEM4cVoxRUpLcUkwQlJvZkl0Y0oyX2dCZWw5WGtsb2RlMUlhOXduQTI4UdIBxwFBVV95cUxNZ194bjRGa0w5X1lqQU43Q3BrR1FqUWFvVUhBR1lYZ2g3TGRoLWV3Nko3UndNQ1RtZ21tOWkybEJQWl8yMHBENzhVUGVPaURxRWRiS0tJMzFjaFZ0WnN6SUdjR3RnODNYcHRlcTFJVHFJNzhVQzhPUmxEXy1zRV9EVllGcmV2WjVQc1RYT3ZvX0hrLU1qRzl2eGoxNDRfc283VnJyb240NEpKUm1TWlpUSEJ4YXFVd05GQkh4OUlHQnBlMnVyRTdv?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTy1laVN5cUxmV0dFektrY3pCUUoxdWE1ZHJaTm9PY1prUWFoMks1bjkyem92Ny1KbEtKSzB2Ymg5QkJ3NmNkZmZxMFB6NDR4Q2wxOFNXaERQb09RZ1h4Z1BueENzLVlNTm0wVHg5eGFyOEdOVzNWZzJWRXFfbkQ3LVB1eG5MX290QktXQ3BEaXc4Vzc5QS1vYS0wbVpaNE5SSm9UU1BGMVFNTm9RdlFWR09KSE5kWkR3?oc=5",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWM2ZVRXNk5XbUlxUDRIay1zSU5ha1dGSTdtaGpsOHp6ZndoVVQ0RkxDYjR5MFlpVkdHeUpNNDlDOG5TNW1hTDM0UXF5UmNwcWk2ZmxfUEV1YVhWbnFxMjdZRG43N1pIb2U1cFlNbEhJcUdvY3Z6X0lRTG5STm5HRzVnYjYydw?oc=5",
+  "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+  "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16199",
+  "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXUtQkhQS1M5b2xWU1k1YnF4clllUExGZ1paWmU1dnFyeDJxdnNma3lnNWxEX2F4ZHNWRnJRS0dtOFB1LV9CMldhUjFzZjFiU2k4RzRTQnAzVlNCcHRTNmlGdVlXckFodnBrSEcwNHdnaS1wTnZvbjZkWWU2TzhrR0F2SFFiRUpYY2JBaDVYd05EOGdwRjRYcTlsalktOVNJSDlObHU3WQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYl9ZWFpMTko3UDlxbmZEOGRnYVZ5REg2aFdKeU1GakdFODdqd2NOZW1Hai14VUN3R1pXT1NZOFdjUXhSb0xKcnZZQzV0UVFVR3VmODJ1MWNaeVRtb1lGeHR5Q3BPTDUwcmFPcFc1UjdpQ09MTk9WbEZBRkFpZEtTRHptbzljUGxqQkZYMlBweVJ4T005R25mNDF1bFVPcWxfOWxv0gGoAUFVX3lxTFAzWlZpMzk4S1VOSzJYNHVnUVBGZlFMeS1wWERvekJZM0ZVLWd1VWF5ak5SMk5YR0w3NHpSLVpubmhxN053MXQyWU4yTlloQlJhM08wbkZDWXozUUZjd0NXcm1aNEl1cmZQUkxYc0Z0TEV0ejBMVjVUckZXMG5Qd0w3Q1BfSGd2XzBWY283XzlzVjVDZk8xa2szOUJtcXVvaWR0U2R4eDg0Qw?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkxlb0hfOW5lTFNjcFhtTU91a0RRcWlnV2ZoalVQdVUxS0d0NEFPT04wZTNlTDJPalZDN2hnakgwRnR5Y1p1N3JJT003M19wblZoNU1JSVBWMmp3NUpSeUE0bWl5cmZUeDgxdjVGS1VPRndsLWdkc3VkRVk3cV9fZElUUzF3dlJ0T0t5NG1ISnFVRXU5UkFoM3JoWmtsdE9MQlVZSDd2NWJSNXdJ?oc=5",
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+  "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFhXdXpqckVKWVVpLV83ZFdaYy1VbW40bWJKZzM0YXZIUnFCUlNfdnlkZkFjRlFtWFpDai1kVVhVQjlVMXFmTExaUTJmQTJmQnNlUk4wZWUtWGtrM1ZZYWxhWmNJa3hMTHEzbjhGc09XUW9lTDI0Y040ZXA5SzkwLTdHMnhKc2lzVmd4c3lQSms1anoxOEZuMDhDdDFVNmljaGtyaVloNkJ1Z2J4WnA0WUVWbjI?oc=5",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16198",
+  "https://www.datacenterdynamics.com/en/news/retn-sues-us-government-over-baseless-network-ban/",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTk0YWlPcmx0bDVpVUNwNHpEaXJxbTRBWWJhdE1pMi1qT3dLSlp6V3dTTW9sQk1ZcHFfdU5kOV9oV29LZk9yV2VsczFvc2VHRXBwZG1fOFIxNmMza0kzZmc3V0I3Y1ZySzE0MjBaZWszM01ZTWtLU0I4UE5WWHJKMXpPWGlPRkN5b2hyTGYtV3ZxQl9oTTg2WTlBWmxQWXhtWGFTZ1lxNDRxY0E2WWI0b3VsV1Y?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWhoTUpSRGt6bFh0Q2hJcUM5aS1zQmdwR1hjaTBQUHR3RnF0TG1ZUmtlOFRldDJJbTZ1bHNfYjdBa0xTOEEwMnN3Ym95S1ZiSUx5bHhlUXB3SW4tOWEtZmNoa1dpOExDM0tNc2R0a18tWjJDWks1Q3lUNHlHMUtNUXlQb0Q4QzhaUl95Z2NpSlFDZUEybTl4a2lMaFo1M1R2RGFQMFhsLWhKVjTSAbABQVVfeXFMTW8teFo1R192YmpTQ01oMXYtLVdnU0dadEtmM0lkaGU4S252dkMyS0ZkVDVLNi1fTTNWZjVxVDBqUHlIY1kwT040a2lVM0JIV2Y0RHl5WjBEN1RISzBpSE5ITzAwV2E0a1B6QXpEUFE2MFU1eTVzM3ZxZ3JVT3VmeEd0c2RVZTlsWWZISUVVaHpkNGptOUJXcW0tbGI3WEdycGp1NFgxSjRVb1J6YW53ZUg?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU09KdHIxazlaSlJIcWU5b25CNnFoUnAwSHFUUzN1TC1iWXZ0SFRBeGZXelJnRHpwQlZBZ3c1SUVUY0dXMmVTc3JrRUQ5cGdVdVRkYTNpOE5DNV82MDhzVjB3VlVrQkp0RUZWUW5Qek5nak1lYlYxd0QwUG4yMjBKMGp0ZnJEdzc1cGV5OG1OQUVrWlFZelU3NDdTNldES0cydE1HRkM3YzRnaTBaM1g1NVZ1cDZNcm9iLUR3Yg?oc=5",
+  "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+  "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjRPMkk2eWMySGRPQVRsMGpHTzlSMUtfOXVFYWN2dG5aaFBlQldTVU93X3FIOVZ6NkxFZUhWeWlzWnJkQkl2YXhueDFXSFc5RktmSFhPeEliYmUzekFkbjJGTWpxeVdmWlQtMnFhWExGUDAyRmp5VzZvUlMtNkh4T0lOM2RsLVpCR29jN2hkbGJ0Y3l3WHphZUFseXM1XzRKZVN2MTdkeWUyaXVPS2pv?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16152",
+  "https://www.datacenterdynamics.com/en/opinions/network-responsiveness-in-ai-a-look-at-north-american-mobile-networks/",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ01Bd1Z0cWY4azRIU0gwWGpGTXltNm42VW5lY0NWOVh0ZTgwblZ5cS1WNnN5dmVqTlMyWlN0OGItajdqUTYtc2RwTkxmQXJneFV2eUVrM1JBOEg0YnlCckU3NGxPSEhWLVhVWmlIUkUwM28wTEw2WHpqeEZnUlFsSDFGcGJzSnJnYTZPQmZlT1NGdzREOHVZa2xCaDUwNnM4ampibnRILVBDVWhFWmdSRUdOekZJMU9hOW5oZFBVbFDSAcYBQVVfeXFMTjJEeXVFR2FuaGlGWjFWNXdFQnBVblVVTHQydTlMLWFKS2ZTbU01aGxHSTZSQ1NiN2VWS2FrTVd5bUF3bWM0RUJZR2dTM1Z5ajNTQUxYYS1YMWk5b0ctM0FhNEY2bFcxZlVjWGM1QlhPTG5iZkNKSFZqdDBlVmJQZVI1VWRSSDdYNXhSRGlJbVJuWGRUVGlfcVo0cW1mN3VMLW41a2FmNjQwMjg3aG9Bb1g2WU5jSkw3NWh2QUxEUWZoTFgtcklB?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaU44MGR4V1JWWlB0elo5WHNPcEVGdWx5M1pkY1d3WEcyR0lfR0ZCODduTi1zWTc4QnV6M21tSjYzMU9pdjVSY0lSTk9HNXZSTjZSSEJjeXZ1bUFxNzVsVmpNaWNlLURacm8xMGpYS21JbVBmQkEzRUVhcnFPM004blRqekxQVl9neEFvYU9lSWdhRXFmckxRNzdaNF9CZ0p6cW9mYnNyLUtQRkVXS3gxWUNuQ0ItbG1tblh1RnZ0T01tZw?oc=5",
+  "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+  "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFUTTBSNUxvZVZibU1KS3ByclJYRDJSNFZrUkVCcUdlcW9kbEVEMDlzYm9hUFFVOWotRld4WHpiSVAzd3ZjX25FRVhHNFpIT1NhVFhFVVYxaEVVRm9HUXBhLVNIb2RmaGpZRmpRXzRubnZFT09BUWxYQzVtV1dTLTFMMHBGeUM0UU42c2hGcnRVcnpCdVBMUUJZSW8tT2JTZmZ3anprV3A1RXNwWHF0LVhDYnZWT00?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16151",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWdLUlBxaFZGSUZjMkdFalVlR3pjTnJ5dFhUcWxrZ2dvMFMtbEpDRXcyWU9YQngtZjdqRExlWjlhaFZtbEVzRnZ1Q3BZVUVtcmFGVlF6NkRrajFWekZjU0lFdlZ5WmJqeWk0VEVObmY5SEJDOG9CN1QyemNxUUlKY0xRLVJRWW9IM2F2YWdPaGhiSURwNlhnOGJn?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTZRUnNiNjRKeTNyS0JBcl9RaDFHRXB4RGNzNmVSM1ExdnJhd1ZvTXNDSG1sM2NDQWVsd3BvQm5uZ3ZqaFNtMTNRaFJ3SGxfclEtZEQ4U040SGE1WGNmTFFWeFJGbm5CR0NHV0JrYml3ZjhUb1lTMnJJaHF6YkpvRFJSRUpKWFhDM3pwRkx6SHhWM21kNzdsUG9sQWIwR2xXN1BaaTgzdGtweTAwM0dfQWd5dklZNlJkZl9PWXRKR0kwLWtYMDJLcmV1ZC1wSWI4Y3RnNzBtY9IB3AFBVV95cUxOYWR2bHJuLUZQUjNuendlRlNBU3FTWXdxMnYxRkg0MkdYSXlIa3ZDNVJFd04tTmNRanlZUUpzN3dHeGVVbk1JZlNla1o3MDhMQk13MEczSzNOY2Q2Nm8xNkZuUXZpMjF3NEllUmVZdF9PZ1lrWGRUVmhqaDlpa2pPNVQ4U01OWHJrYTFuRzhjaDR6TS1ZN0tWZ3pXTTdyOThmTFFjZ04wX3lsX3A2V2R0V1Rxcnc4Q0drVlFaYzJnMEtiOW9YdzZiOHRvQ1hOeXg2RVRhUnpnOXBTWUVf?oc=5",
+  "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+  "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRPczY5SjJQZTRMdGRqMUdMWWxKeXd1eUNxMUdZN3Zic3hVdGVXN1dyaWYyX182WnRDdU1xVVVMdWpJREd0YUFLejRTemk2c0lZczRJWjU2YmhrZU9IX1F6djF6V0c3Q3ppaElMbTFzUmJubkJzT3doQkdQaDFmX1ZVaXNOQXdPLS1xTGV3Z2x0ZC01NFM2ckZ5RE9xazJjaC1UNllKYlFPbTFTOTJ4ZHh3?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16153",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1hUSU9qN2U3aWxaOW1ITWFjdV9zcVd3WnpnVU54VkprODlqWUZGNUVyUmIzRmFhc09YUHVWS0lQRXRncUw3QjhINWdRTzdTR2MtT3hlczFTR3VZU1NkZnByWVNwc1dPZU0zMnJRRm00c092M2l3WklkSk5KMGVtallfdEl1dnNBUWZqR3QtaDJTQ0N3ejJHRE5Ra1R0SElBekI5VmpaeDVQdHVHa2EwVDVacVFmNm1FbTJMMElZUGR3d190RTg5TDY1NXV1aDhaU01ialZjaEZYa1ZuQnQ2NFVGd0w?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzlQVUU2YkhWb1ZwTnQ0WC1Vd0VMRTZlT0RuemVPMHFqT2pCMktONG1nbVMxdDVzSjB5d3pITFI0N0lkSk5HV09lbzhoZFFacjkyYmdYLWxDN1hwWE81SHFOTGhmZnNBc284UGJ4bS1vbDJsTElLaFhFeXprQmd2UkV4cXpjMkszQVdUdzhiX2wzRXY2dUwweWFMLXFfZw?oc=5",
+  "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUFlTERxdzBRUUZZdUdIbFVrNHZ2MW9fVEZGS3U0ZDNsWXpteHJsTV8yZHhPYlU4aHBxMlZnRTNQal83cl9ISTNya3RuTk9ka21vX0lUdlhwRXFNTGN2bjdTa0tTMFlCaHlyZzJ6TXRQd0gxclJaZ3dtNF8tQTVsV0tfSWp6dWF4emE3R1pQbVNBWno1bzVxTTYzOGt3bTJzbGpTcGx4VVgyZ3l5Njd1UVlB?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16154",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0Um5KS0JrRlA5dlk1RXdYNDdwUU4wWFNKb29Qd0UzdTlXVDZRTVdBTW5XWW94UnFkV1ROSUNPX3FkdEtBbUo5SGVxYWxja21KeDJ3U0JTazItR2xUYlVFN0FUekd5NnhrR05yd0Z5Z1VNa0pabWlvOHlnQ00?oc=5",
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbDdvZVhmSm9obExuaktQTVd4VFpyVG13MFF6MVUwYXl2NmRqNmlLMGdqcmZTdXdLZ2s5SGVaenFCOWtSNzBrblI5NHZZSFg2a0QyV1JSdVBiN3gxRzVhaV9oOENqbW00Y0NiQkp2ZlJqRjJmdENZeDluQ05hNXlkU01scXdHVEdPcU1pLTVkSWpBeDVPT0JnNlpOak5OVm5FeXRLQmhral9xdmRHN1o3VWk2MzdYU2l0dV96U3FFc2pjbFBxeV9wYlFSbzBTLXhhVUJSNEVTRzZuLVRhNkE?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2VWSXU0dWxrUWFKcU53YXRuQlNiT08xSzBLajBuZUxGalpSemtMNGI2Z3VxV2R6YXVRV2dtSzYteGg3Nl9DUVV3SFNiMWJBSzNBXzd5Uk5JQ1luRzYwUzlmbUJabTZRZVdnSHNlZi03M21DSnJiM0ZQQlJ3bDB0N2JUSW8zU0x3dTBfYmFNcFJZZFMtbF9YMXBnMFZ2akdJUjBkRzNwTUszYnJmUzBDc1p1QWNIdw?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16155",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEQ4M3lZOUJIZzBjRTJKSThWUFRvcmxXbzUwNUo1RUN0N0dOdUVEV1NpSXl2aHVNeGtkdXJid1ppbmprMGcyTDFkSE5TakIwUGJGZWlLTmNxYmxhYm9kUzlXZTFYcWFSSHVCT2dEY21oVDVweldrYnRLWDE3NmVRMU9QQ2RzazRkUGlhZQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQmtzbEpnTTJtcnEyTlNjZGRTb2ptLTYwN2xFN0NLR1hUQzExZV9ibnBjS1MtdVJKZVNYSC0xdmV3R2YtWjJzaDBSdTY1Y1NTa051YXZ6X2pfM3NkNDlGZy1DdUgwSVFualFHRnA3X0ZIT0w4M1pscmNubGYybGx3R1M2b0JnN1BGTlJvM1dTcDljRXVlUS1PVVl5UFNDdG85QmIzNmVVajJUWGptNkJCUGRZSm9iMHhVeDdORGszYzVQdw?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16157",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkhWdDRRUklUUk5obFpEdlJqVFd3WndmaDJoNW96OVFjNWVRbU5HUnlGZVBONkhHZEJ5SjJ2WXB5YWFCUWZ5N3ludVlhNnFaZzNiaEhrd29oU3BIaUNNd0NPOTJDdUZTbWR6blJ2cFpNOU02TlZYcHB5WDZFLU50dER1QnIzSzJjbGMxb0VyQ1lkTEc0YzNZdkJRWWtaRGVtTjhwNGJUMlR6ZEtudUZEbFllUG0xNHRYVHVxMHUyb21RRFBCUFFqOQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHFJU0NwVWtlb3ZsUUlZQTNQWFFXV1loYUR0bkstTWVLc1lLcGk1QTNodzl1MlVLUEI0ejBBZHhFZHhza3pzajJwZUt5bVNKV3U3TmVWeEY5SW4wZ09aSGtYS1Y3bEpCUFVONXBacFhobGVtdGlqamtRNkRFRElvNl9sc0R0TFR4cmF2SE5TQnplMC1qVDEyUXJYLXEzQy1FX09GM0RHVDloa2VWUXZNV1hKQkpLWEs2V2dIdQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16158",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGZONmw3UV9GQV9nMTFsUndYRDdwYlp2b2pRVnV0VEF6YlJGd2lWVHlZa1Y2VU9Ia2w2RzZ1XzJPcTNYeDhrZF9pM1hFWlljdEdvaEFCOWxQUG1zYURwRGxhQk5KOFhNRUlTYmZJTDBxV2ZPQTV1XzBUbTlTYkwyV2d1clA3ekNnS1NYRUwwRExSQW4zU19KbXlpVU1sc29ZRDAyY0VCUVJMR1JlMGhXMERTSQ?oc=5",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5",
+  "https://www.thelec.net/news/articleView.html?idxno=16164"
  ]
 }
