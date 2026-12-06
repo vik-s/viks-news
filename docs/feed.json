@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T17:28:14.858145+00:00",
+  "generated_at": "2026-12-06T01:55:14.576154+00:00",
   "model": "claude-sonnet-4-6",
   "backend": "openrouter",
   "sources": [
@@ -12,7 +12,7 @@
    {
     "name": "ServeTheHome",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "name": "The Next Platform",
@@ -32,12 +32,12 @@
    {
     "name": "Tom's Hardware",
     "ok": true,
-    "count": 10
+    "count": 1
    },
    {
     "name": "IEEE Spectrum",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "The Register Off-Prem",
@@ -57,32 +57,32 @@
    {
     "name": "Bloomberg Tech",
     "ok": true,
-    "count": 9
+    "count": 3
    },
    {
     "name": "Bloomberg (via Google News)",
-    "ok": true,
-    "count": 21
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Reuters (via Google News)",
-    "ok": true,
-    "count": 14
+    "ok": false,
+    "count": 0
    },
    {
     "name": "The Elec",
     "ok": true,
-    "count": 15
+    "count": 0
    },
    {
     "name": "Korea (Herald / Times / Chosun)",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "SCMP Tech",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "EE News Europe",
@@ -451,8 +451,8 @@
    },
    {
     "name": "Vishay",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Littelfuse",
@@ -581,13 +581,13 @@
    },
    {
     "name": "GlobeNewswire Semiconductors",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "GlobeNewswire Computer Hardware",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0
    },
    {
     "name": "PR Newswire Semiconductors",
@@ -607,12 +607,12 @@
    {
     "name": "PR Newswire Computer Hardware",
     "ok": true,
-    "count": 0
+    "count": 2
    },
    {
     "name": "Data Center Dynamics",
     "ok": true,
-    "count": 7
+    "count": 0
    },
    {
     "name": "Data Center Knowledge",
@@ -652,7 +652,7 @@
    {
     "name": "TechCrunch AI",
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "name": "Chips and Cheese",
@@ -671,82 +671,82 @@
    },
    {
     "name": "Topic: co-packaged optics / SiPh",
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
     "name": "Topic: optical transceivers",
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
     "name": "Topic: HBM",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: advanced packaging",
-    "ok": true,
-    "count": 3
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: AI silicon",
-    "ok": true,
-    "count": 20
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: foundry / process",
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
     "name": "Topic: semicap",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: datacenter power",
-    "ok": true,
-    "count": 6
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: liquid cooling",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: interconnect fabrics",
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
     "name": "Topic: SiC / GaN power",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: chip startup funding",
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
     "name": "Topic: export controls",
-    "ok": true,
-    "count": 4
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: neocloud / AI compute",
-    "ok": true,
-    "count": 10
+    "ok": false,
+    "count": 0
    },
    {
     "name": "Topic: enterprise storage",
-    "ok": true,
+    "ok": false,
     "count": 0
    }
   ],
-  "candidates": 120,
-  "kept": 6
+  "candidates": 9,
+  "kept": 0
  },
  "items": [
   {
@@ -3377,139 +3377,9 @@
    "tag": "fyi",
    "date": "2026-11-22",
    "added_at": "2026-11-22T07:20:47.562728+00:00"
-  },
-  {
-   "url": "https://www.datacenterdynamics.com/en/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware/",
-   "title": "Microsoft becomes first company to use Intel\u2019s EMIB packaging technology for Azure hardware",
-   "source": "Data Center Dynamics",
-   "published": "2026-11-20T14:07:17+00:00",
-   "why": "Microsoft is first to adopt Intel EMIB advanced packaging for Azure custom silicon, with a confirmed multi-year Xeon supply agreement\u2014a concrete packaging beat with named customer and long-term supply signal.",
-   "topic": "packaging",
-   "tag": "deep-dive",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-reportedly-struggles-to-produce-working-sram-on-its-2nm-node-putting-2027-mass-production-at-risk-company-faces-significant-challenges-using-euv-to-develop-gaa-transistors",
-   "title": "Rapidus reportedly struggles to produce working SRAM on its 2nm node, putting 2027 mass production at risk",
-   "source": "Tom's Hardware",
-   "published": "2026-11-21T15:30:00+00:00",
-   "why": "Rapidus cannot yet produce working SRAM cells on its 2nm GAA node, putting its 2027 mass-production target at serious risk\u2014key data point for Japan's domestic logic fab ambitions.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-11-21/california-nvidia-probe-covers-potential-criminal-law-violations",
-   "title": "California Nvidia Probe Covers Potential Criminal Law Violations",
-   "source": "Bloomberg Tech",
-   "published": "2026-11-21T17:11:23+00:00",
-   "why": "California's investigation into Nvidia's alleged illegal chip sales to China has escalated to potential criminal law violations, raising the legal stakes significantly for the company.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWlDNlBmb1d2U0JwYU1aa09CcDIycnBwd0JVZ09kQ19kQ3JMS29Kcm8taDR3SXQyR3JoMTJUUGhRZXREUjc5OEVHdUtteXpjWHpnanZ5amsyaVhaMjlPTkg0UVVhMXJRci1hYWxvTklyN1otZ0ctYl9XYTR0bjJrM3MzVTM2TVlaQVEyN1M5WTFvQ2pYaUlmNmVEQ05Ydw?oc=5",
-   "title": "Nvidia\u2019s financing risks could keep AI chip stocks under pressure, analyst says - Yahoo Finance",
-   "source": "Topic: AI silicon",
-   "published": "2026-11-20T13:53:14+00:00",
-   "why": "Analyst flags Nvidia financing risks\u2014including SEC probe and California criminal investigation\u2014as a structural overhang likely to keep AI chip stocks under pressure.",
-   "topic": "ai-infra",
-   "tag": "fyi",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGo4NFNseHFSSXcxcER3M2xqWDlsWmJBelNUcVc1TVBfOGlQZnNkTFZPQUcwb2ZzUzBnWEtEZVZmZUcxSm1WX29QcnBYVVRUY2kzaE0zam44eWxYMjZfbEdaX1h1cWJybk1iejNmZGR2OG1YYlRabVpJcFNLTlVqV0FIQklNMXY5YXdxdVlyQ09uZFoyQlJzLW05WQ?oc=5",
-   "title": "The county at the heart of America's data center boom hits pause on new projects - Business Insider",
-   "source": "Topic: datacenter power",
-   "published": "2026-11-21T18:43:00+00:00",
-   "why": "Loudoun County\u2014the heart of US data center density\u2014has paused new data center approvals, a potential constraint on near-term hyperscaler capacity expansion.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTJCVjV6OUtoUHMydU9NcTRYZnRWemN1bHlDQVdCR0dFa1UzUk9TSUM3VnpZUl95RzVMSFRyb1c0T3IwbnZLdXRKcTVjRkdJeEgwdWl0aXowZ283dzBGSlVmdF8wWW1lQXBiU0dxR0RKckk2azVBdUhKWENSbWI1bE10X2d5YlN2NnZYcGM0RXpJV084UDNNUjVR?oc=5",
-   "title": "Coherent stock falls 15% as the AI chip rout hits optical suppliers - Startup Fortune",
-   "source": "Topic: AI silicon",
-   "published": "2026-11-21T18:25:05+00:00",
-   "why": "Coherent's stock dropped 15% in the AI chip selloff, flagging that optical transceiver suppliers are directly exposed to AI infrastructure sentiment shifts.",
-   "topic": "optics",
-   "tag": "fyi",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzX2xJSlNYRzhZdm10dzYtdjJaQU9oTWxlZEtMNUJaZmdZZzRXSjZvNXVaa2Vmcm5pMll6YmRZN3NESXZLYXoxckNNdVkyWnJ0ME9CVW15bTBIUGZVcC1GbmVGcGVnVmFvMkdGREc4SmFNTXo2?oc=5",
-   "title": "AMD data center sales surge 97% as AI chip demand reshapes the company - Crypto Briefing",
-   "source": "Topic: AI silicon",
-   "published": "2026-11-21T14:05:00+00:00",
-   "why": "AMD data center revenue surged 97% YoY, confirming accelerating AI chip demand diversification away from Nvidia as a structural trend.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmpQQVdqRTFyNlZSVVFsZG8yNGJ5WWRaOU1ZRXJXQkJJM05GaXY5ZUpQTndMVVljNXNpYUJDUmF1T3hQcWkzNi1udWc4c3pMV3F6RFk1dUctcG5jOFlRcUJDMV9IM2hBdV9KbUJqSmJVa1lXS19LTUVJcUg3alFNWl9RREgwRUVrRU9LSkFoRGZJUWpxLVB1bzlldWE4VDRHRmczZVBMbXFiYlRVSHQ2S293M1JnZUNMSTdZdEVKTVpMXzA?oc=5",
-   "title": "Oracle says OpenAI infrastructure deal is fully funded after final capital raise - Reuters",
-   "source": "Reuters (via Google News)",
-   "published": "2026-11-20T22:11:47+00:00",
-   "why": "Oracle confirms the OpenAI infrastructure deal is fully funded, locking in a major AI compute capacity commitment with direct implications for data center and accelerator demand.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/trump-wants-to-ban-us-companies-from-building-overseas-data-centers-as-bans-slow-development-also-considers-putting-a-tremendous-tax-in-lieu-of-prohibition",
-   "title": "Trump wants to ban US companies from building overseas data centers as bans slow development",
-   "source": "Tom's Hardware",
-   "published": "2026-11-21T16:29:39+00:00",
-   "why": "Trump is considering banning or heavily taxing US companies building data centers abroad, a policy that could significantly redirect global AI infrastructure investment.",
-   "topic": "ai-infra",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://www.datacenterdynamics.com/en/news/nebius-expands-israel-data-center-lease-with-mega-or-by-134mw/",
-   "title": "Nebius expands Israel data center lease with Mega Or by 134MW",
-   "source": "Data Center Dynamics",
-   "published": "2026-11-20T13:07:03+00:00",
-   "why": "Nebius is expanding its Israel data center footprint by 134MW, a sizable capacity addition from an AI-focused cloud operator.",
-   "topic": "ai-infra",
-   "tag": "fyi",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
-  },
-  {
-   "url": "https://www.datacenterdynamics.com/en/news/us-senate-passes-bill-requiring-data-centers-to-pay-more-for-grid-infrastructure/",
-   "title": "US Senate passes bill requiring data centers to pay more for grid infrastructure",
-   "source": "Data Center Dynamics",
-   "published": "2026-11-20T15:15:07+00:00",
-   "why": "US Senate passed a bill shifting more grid infrastructure costs onto data centers, a legislative development that could materially affect datacenter power economics.",
-   "topic": "power",
-   "tag": "digest",
-   "date": "2026-11-21",
-   "added_at": "2026-11-21T21:54:16.904198+00:00"
   }
  ],
  "seen_urls": [
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSS02aVFoTnNFSHVQZThCaVFoem5GQnd6MkFZTGtnMUxSVFFudHQxUF84VkVsRGs3c0RkQmtPQi1VeEZjZVBramI1RGJvSHdJVjFFbTJwSjQ3RC13Q0FEbHFUdXh3WW5yZkU1cDBzNFBaVm9tVHFuaVFFRDU4WmxlNjVHOFhVRmdCRzNoTXlJeUpsODZIOHc?oc=5",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3E0WWd6ckIzek9CczJ0ZEZuTk1pcTE3RUpRNzJJSWg1bVdmX2dqZXBSR0tCd2I4VHk5dWx1ZjRHWng5RmI0VXFGSHgtblF2d3B0UkptVDRNa2pyNnZtVWNiUEFlSjZTQWF0QzFqQWdNRmpfalEzbWx3ODAydDI2TGNqeWw2UQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVkaGNLYmRZZ2NqUm1DakVZNjltZDVsaGJjNGtzai1jaWVxY2lYMjlpRndMNWItdHdPeEJyelFSMU1KTlJ1OTVWUE1TYW00N0NpNXZTZlNyZVZBTkpBa0F6T0JWS2JnRWJmVnJxNG4wV3dhNVcxZjBvaU0tbEpCTk5YY3huQklCN09DdzdwWnBsd0RfcUtjMDBLeU5HcHNQX1ZqZEdWeDE?oc=5",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORG1XZXBFcWFJX1ZDVXd3YUY2ZktrVEZKX1lQSXFpTUlqSjdjZ2NTNHJlampiMXdnNmlkcTAxZ2hVWThGZVh4bVNtUWpyaEdER20yYjhPbWROMzBKMEpRYWFIU3BPNWFzWW1jZEVFdTJTZjR3Ym8zN0RoWDg5Y0V1TkJFQUVKdVJKZ3RfR3ZYTlJwbm5fbkpLR1ZBYy0xd25wdmRDSmF0X0dCSnFkcmdIcC1oSkhQQjgtRlZZOEQyLXdVbHBNdnU1QzZJVDRXTkh5eEE?oc=5",
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZDY1dElBc3BHalVPRVdreGxJTXdRQjktcVctSzBQVDRFZDZ6d0R0S3lwTzV6MGJtTktlSlBLNi1xb2EyODBsVlRnVkpsVlc0QjlfWg?oc=5",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2l0T2h4N3dNZEdhalExbk1TSjVtclFLTF80anc1QTBENWNFcFZYdFltel9VSEI4ZFZPNWxXcXNRNFJUZElrVkUxTjlENVJhMXN1bGlfWV9rZko3ekVIRzMtdHF6SXVlQlJKT25XRk11U0V4ZXRaQ2g2UzlLcGVoWHJiNVUtQmV4bDFHdmwwdjl6R2V4ald3TmRQR05FQQ?oc=5",
-  "https://www.tomshardware.com/pc-components/cpus/intel-diamond-rapids-shows-signs-of-life-in-sc26-demo-running-live-server-next-gen-xeon-7-cpu-breaks-cover-at-partner-booths-no-showcase-from-intel",
-  "https://arxiv.org/abs/2611.25156",
-  "https://arxiv.org/abs/2611.25141",
   "https://www.bloomberg.com/news/articles/2026-11-20/nvidia-scandal-fallout-india-ai-yotta-ambani-adani-am-intelligence-e2e-networks",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmlSZDA3dEs3UFFwUXMwMnpNbndUTTRVazNPVlVIZG9oeGYyVjRyN2I4S1NLVGdDV2pXdl9WZE9BRVJEQ2MzT1FMWjcydllNLUstTnVVaFRaQ1EwSE4tS3VGOWlmOWNQdlJrSXBIVlFBVVZFcDVKQXZuaGExSU03RGQxRkRsU0dkX09XX0w4M2N0S04ySnZRLWRSd3FwUDUzbWVSNE1YTUJoa0dSOGd2d3pvWnc?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWwtcmZqemtkQmd4OWJQUHN1OXZLZTgxM1FtVk5JTlAtNndPYzRndHkxbEZ2MEdNZGtRdWUwMUxlblhtLThfQ0NoRHYtZ1lzd2VkSHc4N0U3UlFjUGFubjBkOFc4bDhpR3lELUoxalJBN1lkUUtUYk1NSk9sanNaeUZrZVVXTWlDV2Zja1FFQ3lPaXNUN2FXb3BST0dmZHd3?oc=5",
@@ -6500,6 +6370,15 @@
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGZONmw3UV9GQV9nMTFsUndYRDdwYlp2b2pRVnV0VEF6YlJGd2lWVHlZa1Y2VU9Ia2w2RzZ1XzJPcTNYeDhrZF9pM1hFWlljdEdvaEFCOWxQUG1zYURwRGxhQk5KOFhNRUlTYmZJTDBxV2ZPQTV1XzBUbTlTYkwyV2d1clA3ekNnS1NYRUwwRExSQW4zU19KbXlpVU1sc29ZRDAyY0VCUVJMR1JlMGhXMERTSQ?oc=5",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=16164"
+  "https://www.thelec.net/news/articleView.html?idxno=16164",
+  "https://www.servethehome.com/intel-arc-pro-b65-super/",
+  "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
+  "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+  "https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958548.html",
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+  "https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958532.html",
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video"
  ]
 }
