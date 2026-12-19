@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T19:59:11.515756+00:00",
+  "generated_at": "2026-12-19T23:22:21.105176+00:00",
   "model": "claude-sonnet-4-6",
   "backend": "openrouter",
   "sources": [
@@ -32,12 +32,12 @@
    {
     "name": "Tom's Hardware",
     "ok": true,
-    "count": 7
+    "count": 0
    },
    {
     "name": "IEEE Spectrum",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "name": "The Register Off-Prem",
@@ -57,17 +57,17 @@
    {
     "name": "Bloomberg Tech",
     "ok": true,
-    "count": 3
+    "count": 0
    },
    {
     "name": "Bloomberg (via Google News)",
     "ok": true,
-    "count": 6
+    "count": 2
    },
    {
     "name": "Reuters (via Google News)",
     "ok": true,
-    "count": 3
+    "count": 1
    },
    {
     "name": "The Elec",
@@ -77,7 +77,7 @@
    {
     "name": "Korea (Herald / Times / Chosun)",
     "ok": true,
-    "count": 5
+    "count": 1
    },
    {
     "name": "SCMP Tech",
@@ -597,17 +597,17 @@
    {
     "name": "PR Newswire Electronic Components",
     "ok": true,
-    "count": 3
+    "count": 0
    },
    {
     "name": "PR Newswire EDA",
     "ok": true,
-    "count": 5
+    "count": 0
    },
    {
     "name": "PR Newswire Computer Hardware",
     "ok": true,
-    "count": 3
+    "count": 0
    },
    {
     "name": "Data Center Dynamics",
@@ -642,7 +642,7 @@
    {
     "name": "Converge Digest",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Fierce Electronics",
@@ -652,7 +652,7 @@
    {
     "name": "TechCrunch AI",
     "ok": true,
-    "count": 0
+    "count": 2
    },
    {
     "name": "Chips and Cheese",
@@ -682,7 +682,7 @@
    {
     "name": "Topic: HBM",
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "Topic: advanced packaging",
@@ -692,17 +692,17 @@
    {
     "name": "Topic: AI silicon",
     "ok": true,
-    "count": 9
+    "count": 5
    },
    {
     "name": "Topic: foundry / process",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Topic: semicap",
     "ok": true,
-    "count": 2
+    "count": 0
    },
    {
     "name": "Topic: datacenter power",
@@ -727,17 +727,17 @@
    {
     "name": "Topic: chip startup funding",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Topic: export controls",
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "Topic: neocloud / AI compute",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "Topic: enterprise storage",
@@ -745,10 +745,54 @@
     "count": 0
    }
   ],
-  "candidates": 54,
-  "kept": 9
+  "candidates": 14,
+  "kept": 4
  },
  "items": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZHpnS3hweW9BNjlsb25IRk90eUY4M2ljN0xqbmNTZ0Jhdk1aWlluUXpXcHNvWm5odWZCeVlQd1o5VzdIeXhLQnBkUkptUW93NWRTbG1uaC1uaXNqclprWVBLbTNDWi10ZEl4bnc4cm9LamFiQlE?oc=5",
+   "title": "Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy - BigGo Finance",
+   "source": "Topic: HBM",
+   "published": "2026-12-19T21:35:00+00:00",
+   "why": "Samsung and SK Hynix both posting record results while pivoting strategy toward HBM4 is a direct signal on memory supply chain direction and AI accelerator packaging demand.",
+   "topic": "memory",
+   "tag": "digest",
+   "date": "2026-12-19",
+   "added_at": "2026-12-19T23:22:21.105176+00:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDFUczVWVVRhN0FGV1RZTFRTUFYyckR5YXo5WUVkcjl4OEZBMmlHSzBqbmk1ajlObGNsMVNQNWx5MU1tN2dZdVpxdlpmYTBwaDFhOGFUc2hrVWZOVHRaQW9pNGJ6ci1fblBObk9yN3pTNC1jVFdPa0wyVlRYblROeWlTcGt0eTlheWRJ?oc=5",
+   "title": "Huawei targets 2M AI chip shipments in 2027 - Mobile World Live",
+   "source": "Topic: AI silicon",
+   "published": "2026-12-18T12:20:56+00:00",
+   "why": "Huawei targeting 2 million AI chip shipments in 2027 would roughly double its current run-rate and signals growing domestic China AI silicon supply competing with restricted Nvidia exports.",
+   "topic": "ai-infra",
+   "tag": "deep-dive",
+   "date": "2026-12-19",
+   "added_at": "2026-12-19T23:22:21.105176+00:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5",
+   "title": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling - Yahoo Finance",
+   "source": "Topic: AI silicon",
+   "published": "2026-12-19T11:29:33+00:00",
+   "why": "Taiwan investigating US-blacklisted firms for AI chip smuggling adds enforcement risk to the export control regime that affects Nvidia and AMD datacenter GPU supply chains.",
+   "topic": "ai-infra",
+   "tag": "digest",
+   "date": "2026-12-19",
+   "added_at": "2026-12-19T23:22:21.105176+00:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jRGlhMjl1MDJyOEJIMFRtSkpGSzdEekVXWlRjRzljRHc4czNGTml2WHV1dGtoMWZ6NDJaVHg1c3RNUlFkX200a2FOcXlZWHRWUUJVOVdwSlE4Q0I3VktGRWFuNHg3R1dKQ3NPSWpaOVRTd2ZPU1RGOA?oc=5",
+   "title": "Taiwan vows to fight illegal chip transshipments - Taipei Times",
+   "source": "Topic: export controls",
+   "published": "2026-12-19T16:00:00+00:00",
+   "why": "Taiwan government vowing to actively combat illegal chip transshipments reinforces the enforcement signal alongside the blacklisted-firm probe, relevant for export control compliance across the supply chain.",
+   "topic": "ai-infra",
+   "tag": "fyi",
+   "date": "2026-12-19",
+   "added_at": "2026-12-19T23:22:21.105176+00:00"
+  },
   {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
    "title": "Nvidia\u2019s new rules force AI clouds to track who really rents their AI GPUs",
@@ -3875,20 +3919,6 @@
   }
  ],
  "seen_urls": [
-  "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQjhMVV9zT280dnVHZXZYaG5FSGN2ZTktRFVUdHVTWkVvTmQwWEw0VElrOHdWUjJUd2s4TFduSFIwYnZvUVlpYTdtekJQOEZ0UGVtSlJvU0lxaEJQZWxCdVZWMUpmc1hDb1VNakRzZ1UyZWgzWms0bUttR0F1M0FOTzlMMlM1aDNWbV9LcnBXTXVjQWVSbkdkOFFDY1F0VkdzSkdZekRhLWFjU0NEblNEN0tnUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-  "https://www.thelec.net/news/articleView.html?idxno=16174",
-  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbnc0am90SE5nZ1FPS3VQWDVuVmdOV2Y1Ti0zLV9fbTNCSldXR20yUS03eFl5bllCOV83S0ZJN18tMDN3cE9jT3FLd3ZjUmluSk5FRXVmMFplNmZhUWdEaFNWby1xdnhyU0NPU2FiUUFoWnp6N1Y4NXhxOW01bTlQYlRSME8yazRudGFON1Npc0d3Uko2Y21MTXRnR1BOWG9mQ2tNbVY0ZHlWYWtjMTFqWGc5Q0paTHVIblNrT3J5aGFtU2czQ1BOcTJzY1dLU1d5WjVuaGtOeGpKRHZwV3BPaWlocjBBd1RNVGNqam5R0gHzAUFVX3lxTFBCdmRzZjk0MEpUcnU1c0dsVHZ5YmN2Zy1mbGkwempfTkRuaEVCYWJsV19hNVNaVjNseDJzcUxlUkkxXzhNSGd1aWsxREZQVFZ1a2pkVkR1M05DbHFkT3d1b3QycHVKcHBBWW9CWVVtQTNvSUt3OEN2UjdzRUs5eUpiM1p6Z0xLY2djSC1JdDN3Vm9ySG1KZVVzVnA2cnFxbzlIWE1vem9iMUZlZWFRdG5oMWRtVTdvXzdETVYtRjJVTlpDNTRFZG5DVFhudkhTcW5Fa3B1SFAySTR6dmpnM2IxdUEtRmgwNHB4cHkxcFRmb1JxYw?oc=5",
-  "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
-  "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
-  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUNqQ0Z0WWVtekVoYW84VUxTMmNCNDVHVHdxeUVYQWpHWWI3WlF5ck9FLU02SmFQT0dMbFBjN2FJMXFuVXVHYl9aZUsxM3RYdzRUUVJ0a19HVERpY0RCSjZqWWIzWUxLU0dvZTdtOG50YmZ2UWEtaVZMREdoaXM3ejZxZ0d4X2tWRUZSaQ?oc=5",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUFJUzlySTZLM25wNDZEajh2dlNWZ3NOY0JBUU9NdFlrZWhrMUtfNHB5VUczZm1abTg5WHhkSElESGVNZFlzUUp3RE41Z0Q5QXlYUVJRbmEzOVVBM3l5OWFoelIxQzJJS0NXWGQ1eU4wMFkxNDBaN1RaZnBNU1dOWjB6eE5Cb19La0c4RlZaSC03WHhoLUc4MlpzOXBxTkk?oc=5",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RLVNKWkJ5cFZ3QVVpS3MtZVhMLXJPU0ZoUFc4ajJybTR5ZDN4MmItdlg3U3V4V2xGNlpKMHI4YjUwRllURVBjQVpYczd0NEpfUDdF?oc=5",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1pEd29RV0RxNV9nQVBKNHVydWJKcUo2Mjg3b3owdUlCbnVVcjNvdW0tWUVtY2ZLM0ZBaWR0NXBXanIyQkQ4Q0lJUDd6VDZmMF9maUZ3b1Z6b3VwZEY5SVN5dkQtalB3SmNBVWp5THdiQWM2RWRnV0RtS0p0M05LYVEta09pbUM4bjJOU21VQlZIbHc5cFlaOHhmZHQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX1Ywc1MtZVFWUklrY0QzRF94akFnWnhpbW1FTFZvQWJXRW5EVGZDZnJ3R2VGU215ZmpSdnpFY05JbjNha3llRU5oX2hRUW54b2hYRVgyMVl1anVad2FIVW9RaXBjQm9FWUJkdGtuZEJDRlBhZ3hlYklIV1RPVnF5Zms5anVCaEpnZTBpa1E1TF9sLU9ucmhveU90bHI2WHdhaVE3NjNveXBrdDV4YzFINTBtNFQwSUMtbnlJ?oc=5",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG13WUFLckl0bWx3OTZHRDRJUENWdE96ZlRSeFY4MVI1RVRaM19lTE9JV09BMnQxYkQwcU5fbHlxbDVjVzUweUxpcnFydWVXcTlRbFJrYnFOZXNVaW9NNTZvaXM1cDd5M1J0eDMxN3pHUlhfV3VFR0k3Q1dWNXBlYVRFYURuSV9nOUw0dGtMMm9MNm5RODdaWHY2akN1VHV6YkdaSXdoYTJlNTh1?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUF4VWp6YjFrUDFNckxHR3lqYVFSOFpodmxCQ0RmZnkyU1RLeHUxS2RUXzNjRkdyQkJoX29aMEJNTmVnVXVqNDRpMVoyeFIzVV9FXzdzdENINnZrSW1WaFdLNFRINGhLYkNzWDg0TmhuSWQxblR0aGM4ODZkNGdkcmV4Vm4zZHpxU2dFUFJXTmRTeXRFYzRQQmE5aDhFR3JMQXpPbDJnakh0VnZraXYyOWNtZ3RJakloT3hfcjVGLVV0Ti1HUXlr?oc=5",
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZV9xUXRoX2w1Y1lEcVZwZTdMcjV6Tm5VZ0Zpd1IzcXhpdjBFWWptdWd4Q0drMl9zM3RJVXBNY054RmE2Sk0ySWl1ckVUQ09idFYwVFNKLTF1ek1IMkNMUGdKN1pyc2FRRnBhVUN1SzN0SGxOcUpHdm10OExMa1ZrVlZLbTliUGRDMWZQWlZnUkJrUURkbm4yZkxBczNRZ0Z5dWRZNkRqdGxfV0twUGVKcHJR?oc=5",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE84dVZHNVJSYWU0VTdUdldiaDVuejd3M2l6MkNlcmtrbW5tc1plZVdvUlE4aWowbVdoT2g2QTBXWUpwMFVYQnh3cFBKZnppSnM2UjVpNFo1eXRJYXJLQ0RGUTBNMm96Ym9SSkE?oc=5",
@@ -6874,6 +6904,20 @@
   "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWVBMFBSXzIzN3lscDMwWko3SzU3elA3UUNVN1I4S1E4OVM1UHF2Y2d3ZTBKMkFudkc3TkViQnp4X2RLbmNxUnNLWjZmb1plRHBhbDFIaC04WTlmb21WbkdoalIxaEVhb3EwY0ZoWkYyNkdyMmNaVmlqbi1YYWJiel9qNDVCdEdRWGFpejNZY3RqbjVhV1VaT2xtYlZhSnU3YTJsUkh0Wk5SYXhFc2NKWE54TzROS2hTZVAxU3ZiRlNBRnNZWmdwdEtGRdIB0AFBVV95cUxQSFlpN3lncjFSUnktN2ZoSGJsUlpJeElmV2N1N2VaTUppeEh1WU5zMjZHYXZJempwSi1UbDhNOFFKZFZIbkJ1bjNTaUZWcTdJZmZHTnl3UzhnZnFaOHJSeFZsYjlDWWJVYVY2LUdNNjViY0FjOXI5WU5wOUVSYzRuQ1VfVjZnQ3lyYnNteGV3OG91M0xQbEJKSEZPbkR4QlZjd1lLRHV3REUya2hNb3ViRXJnRHFoZnB1R0pqRXYyczJrdzd2VDRvN0g3Y2NXakZY?oc=5",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYWxyOUVhdDhyb3RzYzdvT1ZuOWszWUhKbzRHRDRHWk5VWExVRU11LVo0NDdyMUpiQXRrbk5JYzBGZzhESlVFbFkwaUp2ZzBRaGlST2dOSzZqcUlIazU3MzlDYkxJR0UwX0F2M0gwZmtKWDB4OThETDBoOVEtM0FNUFVLWG43M0h4ZTRFcU9GSnhPT0ZfS1FhQzY5YWo2Ni1zX2ktX21Qb0ZCU1dsNFdjYS1GLW54cFVFNTM4SXhheE95bnpmNlJqZnR5Q0poTnlmcEZKdnY1Z01zUdIB3wFBVV95cUxPeHl4TTVma2N6aVF0d0xnclY2MTFIWVZ6SFl6SDJWX01mSHFaTy1rRWZESUN2M2p3TlZNZGRUUUg3ejZhbERZcTJmVGdyNVBUcVNCRmFXeEpybFZYS21IazlPMEhNM0FxSFNfLWtyMHFGeGNWWExjdUNHemhaTjRDRHVjelM2Q2tndVVSTldTeWNGRjFGYktKbC12RmNZRU4xNDk2MTRYRl9BMzFGZDVMZC1QVzhGWmkyaFZCb0dDQzJTR1pURjE5ajVlU1hfcXVadzRHUWwySmFSUHlzTXFN?oc=5",
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOemRjbW1Eam1yU3FLOW5Cd3N2YXVILTNoSVA2Ynd5LWNLWTN2ZXljeW1wY3E5Ujg0SlJpQ0dBcGtRQS1WdFZ2SlVwb2ZpVXhzUDVRZjRaVGZCTmJodzhuX2tKSUxTUzhWenZWY3ZjaHBqd3FMcElnQ3FfN19KR19NdGVqZ1VTd00zWm4zR0JkMUFsaTdXTGgzSU5qQmt6alBVUFA1NmVLSUNram9qZ3M3bDhwU3FZc2FuVnk1bGNR?oc=5"
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOemRjbW1Eam1yU3FLOW5Cd3N2YXVILTNoSVA2Ynd5LWNLWTN2ZXljeW1wY3E5Ujg0SlJpQ0dBcGtRQS1WdFZ2SlVwb2ZpVXhzUDVRZjRaVGZCTmJodzhuX2tKSUxTUzhWenZWY3ZjaHBqd3FMcElnQ3FfN19KR19NdGVqZ1VTd00zWm4zR0JkMUFsaTdXTGgzSU5qQmt6alBVUFA1NmVLSUNram9qZ3M3bDhwU3FZc2FuVnk1bGNR?oc=5",
+  "https://spectrum.ieee.org/california-deepfake-law",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHZfLXV0bGowaEdicFVzSzZrenBsS2lBajM1UUVlcFMycWlPczJjOGFPaURfSkwzQ3gwaXViQUdBdEhqOEE1THZVeEtKbkVFN2Fza09BSnViSHFPWkdJaWZHUXdxd3ZJazNGMWx0QWxETUFBYUdFVFRzNHp6U0Q5dTBFSmpGRFczZlVobnplNURPTFRZUUI5RU5PUkJ3MVRPS3JqNVJEaW1oXzNkaklSc1RMYy1WMXAtckhuekdSRHRES3dycHktbUZGcjNCUFZpYjBEUjRiSVPSAd4BQVVfeXFMTWgyVTlkR25TcnJGRTk4NUZCZzYtRS1sTFAtejV3ME4xUXJzS2dqYTdNZ0o5Qmd5S01kVzc4bUxwazQ3QUpxMVh1UWNET2NqeFJNNnRZTjc0R0w5aE8taHZKNWhQOW1oUDdGeHpWVE93M05vYkl6d1IwWUJWSVh5eG12N0ljMmlKanlnS1NhUjVZZ2dOaVpmckFxSjVNN2NpYUZhQ05ocEdVZTN4czRVQnRqckx6NWZMbDlKMjlfcW9YaXZGb05pNGVRY1lIYzFqeXlHU2J6VlllWUM2Rk9B?oc=5",
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZHpnS3hweW9BNjlsb25IRk90eUY4M2ljN0xqbmNTZ0Jhdk1aWlluUXpXcHNvWm5odWZCeVlQd1o5VzdIeXhLQnBkUkptUW93NWRTbG1uaC1uaXNqclprWVBLbTNDWi10ZEl4bnc4cm9LamFiQlE?oc=5",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5",
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jRGlhMjl1MDJyOEJIMFRtSkpGSzdEekVXWlRjRzljRHc4czNGTml2WHV1dGtoMWZ6NDJaVHg1c3RNUlFkX200a2FOcXlZWHRWUUJVOVdwSlE4Q0I3VktGRWFuNHg3R1dKQ3NPSWpaOVRTd2ZPU1RGOA?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWN6aE1FLU5zb1paazlIOUthdEUzUkw1UWNFLThEM0o4NUNWTjRiSGZDRWVWVWNUMzZvN3JSNy1UQ2dMenZidEIxZGNoYTRJV0hQV0xUYWdlNkxEazl3VTNBZ3B0dUZzanUxTjRNMHQxR1V2X055TzhkTzF4U0h1bXdQanhLZzFtOUtVeVdPYmR0ZkNpYzBsYjU1QWxMZ1h4U3V4cTQyNXpfLVdIdjItOE5vUnJHOThoRDUtVG1MLTVsdGhtblY0?oc=5",
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMG5FNDFfNHZvNFJLR2RWWGl5UWp3bklLN1dBUDJmb1M0NUk4UFNBNmo2TlFFcWNTR3ZUMFhQaHZyR2RYTHZYQXI3TDJmeldCOW4yZzFhc1RYWG44LTJ5MEZhZnpIY1hhanY2VG93UGRWUWpicW9TeEFTbTB2QURwdmFCTDdqRFRTZjVoNU9Pdk1Na0NpZTUwWlFKRWg?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWpBRE50OEZZN2dqZU1WOEU2TW1ZSWtYVHoyMk9CVU1FOGItRGZaOUFYYXRORjdXNmdpUmlLbmphX1hZckFBb1pzTXpSVFIyM3FZT2pzTGZFRVZsVHQ0bmFYTzE5Q016LTNXeU5xMEdBOFFsV0NxTnNiSl9qWWtwNTU0dERHcEVSRXRDNVFxYXBQTmZ4UlkySzJYYUM2SFp2UjNPb0djX1NQTWktZC13eEoxNDhSdDdLNkRSSnFR0gG6AUFVX3lxTE5USGllWEZoVWlLQm0tTy1WdDZTbzFLMTdoNjNhcVN6SUdmSEhfQjltV1lTQlAxUk9td1N0d3YxdjVjUWUxMW5mcDhST3lZc01jRTVIQXd1OXl5Rms5U0NFUlFqSGVyYW9fT0NoeWdoWGczUGprVTRqWk85NDk2TXhRMElfaGtxS2cxeUFzSGVNWkNOSEZDX2RvcXRrSEN3T3p4VkVNWFp3N3N3OGI2Q0ViT3Z6SjB2TGRaQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZEFHTXFVTktxdlRIcFRoR0J6b2M2enh5N3VSNjJnenI0QVpORXo1Yzl2VEh5MG12TlVIT3RuSTVMbl9VQkxiWHRYY3FRRUlEYmdibnhhdXJXYVhzOEZlaWs1cElRYWY5OTd0NkdweGYyTWl4UnozZEZkZEp5ZmhYZ29VRWJZM2JERmc?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDFUczVWVVRhN0FGV1RZTFRTUFYyckR5YXo5WUVkcjl4OEZBMmlHSzBqbmk1ajlObGNsMVNQNWx5MU1tN2dZdVpxdlpmYTBwaDFhOGFUc2hrVWZOVHRaQW9pNGJ6ci1fblBObk9yN3pTNC1jVFdPa0wyVlRYblROeWlTcGt0eTlheWRJ?oc=5"
  ]
 }
